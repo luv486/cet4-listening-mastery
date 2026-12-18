@@ -5,3 +5,6 @@
 .tmp_*
 *.pyc
 .DS_Store
+
+# 中文名源文件与仓库内 index.html 内容相同，不重复跟踪
+四级听力通关宝典.html
