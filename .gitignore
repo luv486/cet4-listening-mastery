@@ -1,0 +1,7 @@
+.pipcache/
+.pylibs/
+.tmp/
+.workbuddy/
+.tmp_*
+*.pyc
+.DS_Store

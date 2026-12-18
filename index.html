@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>四级听力通关宝典 · 高频句 + 历年真题</title>
+<style>
+  :root{
+    --bg:#f5f7fb; --card:#ffffff; --ink:#1f2440; --sub:#5b627a; --line:#e6e9f2;
+    --brand:#3b5bdb; --brand-soft:#eef1ff; --green:#0ca678; --green-soft:#e6f7f1;
+    --shadow:0 6px 22px rgba(30,40,90,.07); --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;font-size:15px}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 22px 80px}
+
+  header.hero{background:linear-gradient(135deg,#3b5bdb 0%,#5b3fd6 55%,#7048e8 100%);color:#fff;padding:38px 0 92px;position:relative;overflow:hidden}
+  header.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.08)}
+  .hero-inner{max-width:1280px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
+  .badge{display:inline-block;font-size:13px;letter-spacing:2px;background:rgba(255,255,255,.18);padding:5px 14px;border-radius:100px;margin-bottom:14px}
+  h1{font-size:32px;font-weight:800}
+  .hero p{margin-top:9px;font-size:15px;opacity:.92;max-width:760px}
+  .stats{display:flex;gap:30px;margin-top:20px;flex-wrap:wrap}
+  .stat b{font-size:25px;font-weight:800}.stat span{font-size:13px;opacity:.85;margin-left:4px}
+
+  .viewtabs{display:flex;gap:10px;margin:0 0 22px;background:#fff;padding:8px;border-radius:16px;box-shadow:var(--shadow);border:1.5px solid var(--line)}
+  .viewtab{flex:1;padding:16px 12px;border-radius:11px;font-size:16px;font-weight:700;color:var(--sub);background:transparent;min-height:52px}
+  .viewtab:hover{color:var(--brand);background:var(--brand-soft)}
+  .viewtab.active{background:linear-gradient(135deg,#3b5bdb,#7048e8);color:#fff;box-shadow:0 4px 12px rgba(59,91,219,.35)}
+  .tab-dot{font-size:10px;background:#ff6b6b;color:#fff;padding:2px 7px;border-radius:100px;margin-left:6px;vertical-align:middle}
+
+  .toolbar{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:22px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .tts-tip{font-size:12px;color:var(--sub);line-height:1.6;padding:10px 14px;background:#fff8e6;border:1px solid #ffe08a;border-radius:10px;margin-bottom:16px;display:none}
+  .tts-tip.show{display:block}
+  .tts-tip b{color:#b45309}
+  #ttsModeBtn{min-width:118px}
+  .progress-wrap{flex:1;min-width:200px}
+  .progress-label{font-size:13px;color:var(--sub);display:flex;justify-content:space-between;margin-bottom:7px}
+  .progress-bar{height:9px;background:#eef0f6;border-radius:100px;overflow:hidden}
+  .progress-fill{height:100%;width:0;background:linear-gradient(90deg,#3b5bdb,#7048e8);border-radius:100px;transition:width .4s}
+  .search{padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;width:230px;outline:none}
+  .search:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+  button{cursor:pointer;font-family:inherit;border:none;transition:.18s}
+  .btn{padding:11px 16px;border-radius:10px;font-size:14px;font-weight:600;border:1.5px solid var(--line);background:#fff;color:var(--ink);min-height:44px}
+  .btn:hover{border-color:var(--brand);color:var(--brand)}
+  .btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .btn-play{background:var(--green);color:#fff;border-color:var(--green)}
+  .btn-play:hover{background:#0b9670;color:#fff;border-color:#0b9670}
+  select{padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font-size:14px;outline:none;background:#fff;color:var(--ink);min-height:44px}
+
+  .part-title{font-size:14px;font-weight:800;letter-spacing:.5px;color:var(--brand);margin:30px 0 12px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .part-title span{font-size:13px;color:var(--sub);font-weight:500}
+  .chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+  .chip{padding:10px 16px;border-radius:100px;font-size:14px;font-weight:600;background:#fff;border:1.5px solid var(--line);color:var(--sub);min-height:44px}
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .chip .n{opacity:.7;font-size:12px;margin-left:4px}
+
+  .group{display:none}.group.show{display:block;animation:fade .3s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .group-head{display:flex;align-items:baseline;gap:10px;margin:20px 0 14px;flex-wrap:wrap}
+  .group-head h2{font-size:20px;font-weight:800}.group-head .desc{font-size:13px;color:var(--sub)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px}
+  .card{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:17px 18px;position:relative;transition:.2s}
+  .card:hover{border-color:#c7d0f5;box-shadow:var(--shadow)}
+  .card.playing{border-color:var(--green);box-shadow:0 0 0 3px var(--green-soft)}
+  .card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .idx{font-size:12px;color:#aab0c4;font-weight:700;min-width:22px}
+  .en{font-size:17px;font-weight:700;flex:1;letter-spacing:.1px;line-height:1.5}
+  .speak{flex:none;width:40px;height:40px;border-radius:50%;background:var(--brand-soft);color:var(--brand);font-size:16px;display:flex;align-items:center;justify-content:center}
+  .speak:hover{background:var(--brand);color:#fff}
+  .zh{margin-top:11px;font-size:14.5px;color:var(--sub);cursor:pointer;line-height:1.6}
+  .zh.hidden{color:#b9bfd0;font-style:italic}
+  .tip{margin-top:11px;font-size:13px;color:#7a6280;background:#faf6fc;border-left:3px solid #b197c9;padding:7px 11px;border-radius:0 8px 8px 0;line-height:1.6}
+  .card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:13px}
+  .tag{font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:100px}
+  .tag.高频{background:#eef1ff;color:#3b5bdb}.tag.连读{background:#e6f7f1;color:#0ca678}
+  .tag.弱读{background:#fff4e6;color:#e8590c}.tag.失爆{background:#f3f0ff;color:#7048e8}
+  .tag.虚拟{background:#fff0f6;color:#c2255c}.tag.倒装{background:#fff0f6;color:#c2255c}
+  .tag.逻辑{background:#e7f5ff;color:#1971c2}.tag.易错{background:#fff3bf;color:#a67c00}
+  .tag.细节{background:#e7f5ff;color:#1971c2}.tag.建议{background:#e6f7f1;color:#0ca678}
+  .tag.场景{background:#f1f3f9;color:#5b627a}.tag.态度{background:#fff0f6;color:#c2255c}
+  .master-btn{font-size:13px;color:#aab0c4;background:none;padding:6px;min-height:36px}
+  .master-btn:hover{color:var(--green)}.master-btn.done{color:var(--green);font-weight:700}
+  .empty{text-align:center;padding:60px 20px;color:var(--sub);display:none}.empty.show{display:block}
+
+  /* ===== 真题测试 ===== */
+  .quiz-intro{background:linear-gradient(135deg,#eef1ff,#faf5ff);border:1.5px solid #e2e8ff;border-radius:var(--radius);padding:18px 22px;margin-bottom:18px;font-size:14px;color:var(--sub);line-height:1.9}
+  .quiz-intro b{color:var(--brand)}
+  .notice{background:#fff8e6;border:1.5px solid #ffe08a;border-radius:12px;padding:13px 18px;margin-bottom:18px;font-size:13px;color:#8a6d00;line-height:1.8}
+  .paper-bar{background:#fff;border:1.5px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
+  .paper-bar .row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .paper-bar h3{font-size:16px;color:var(--sub);font-weight:700;min-width:110px}
+  .pchip{padding:11px 17px;border-radius:10px;font-size:14px;font-weight:700;background:#fff;border:1.5px solid var(--line);color:var(--sub);min-height:46px}
+  .pchip:hover{border-color:var(--brand);color:var(--brand)}
+  .pchip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .pchip .yr{opacity:.75;font-size:12px;margin-left:5px}
+  .scorebar{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
+  .scorebar .sc{font-size:14px;color:var(--sub)}
+  .scorebar .sc b{font-size:20px;color:var(--brand);margin:0 3px}
+  .scorebar .spacer{flex:1}
+  .qset{background:#fff;border:1.5px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin-bottom:18px;box-shadow:var(--shadow)}
+  .qset-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:15px;border-bottom:1.5px dashed var(--line)}
+  .qtype{font-size:12px;font-weight:800;padding:5px 12px;border-radius:100px;background:var(--brand-soft);color:var(--brand)}
+  .qtype.conv{background:#e6f7f1;color:#0ca678}.qtype.pass{background:#fff4e6;color:#e8590c}
+  .qset-head h3{font-size:18px;font-weight:800;flex:1;min-width:180px}
+  .play-audio{background:var(--green);color:#fff;border:none;border-radius:100px;padding:13px 22px;font-weight:700;font-size:14px;min-height:46px;white-space:nowrap}
+  .play-audio:hover{background:#0b9670}.play-audio.playing{background:#e8590c}
+  .tog-trans{font-size:13.5px;color:var(--brand);background:none;margin-top:14px;padding:8px 0;min-height:40px}
+  .transcript{margin-top:8px;background:#f8f9fd;border-left:3px solid var(--brand);border-radius:0 10px 10px 0;padding:14px 18px;font-size:14.5px;color:#444b66;line-height:1.95;display:none}
+  .transcript.show{display:block}
+  .quiz-q{margin-top:22px;padding-top:18px;border-top:1px solid #f0f2f8}
+  .qt{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+  .qt .qn{display:inline-block;background:var(--brand);color:#fff;font-size:12px;width:24px;height:24px;line-height:24px;text-align:center;border-radius:6px;margin-right:9px}
+  .opts{display:grid;gap:9px}
+  .opt{text-align:left;padding:13px 16px;border:1.5px solid var(--line);border-radius:11px;font-size:15px;color:var(--ink);background:#fff;display:flex;gap:12px;align-items:flex-start;line-height:1.55;min-height:50px}
+  .opt:hover:not(:disabled){border-color:#c7d0f5;background:#fafbff}
+  .opt .letter{font-weight:800;color:var(--sub);min-width:20px;font-size:15px}
+  .opt.right{border-color:var(--green);background:var(--green-soft)}.opt.right .letter{color:var(--green)}
+  .opt.wrong{border-color:#fa5252;background:#fff0f0}.opt.wrong .letter{color:#fa5252}
+  .explain{margin-top:12px;font-size:14px;color:#7a6280;background:#faf6fc;border-left:3px solid #b197c9;padding:11px 14px;border-radius:0 8px 8px 0;display:none;line-height:1.8}
+  .explain.show{display:block}.explain b{color:var(--ink)}
+  .explain .loc{display:block;margin-top:6px;color:#1971c2;font-style:italic}
+  .result{text-align:center;padding:36px;background:#fff;border:2px solid var(--brand);border-radius:var(--radius);display:none}
+  .result.show{display:block}.result .big{font-size:50px;font-weight:800;color:var(--brand)}
+  .result h3{font-size:22px;margin:8px 0}
+
+  .method{margin-top:44px;background:linear-gradient(135deg,#f0f3ff,#faf5ff);border:1.5px solid #e2e8ff;border-radius:var(--radius);padding:26px 28px}
+  .method h3{font-size:18px;margin-bottom:14px;color:var(--brand)}
+  .method ol{margin-left:20px;color:var(--sub);font-size:14.5px}.method li{margin:7px 0}.method b{color:var(--ink)}
+  footer{text-align:center;color:#aab0c4;font-size:12px;margin-top:30px}
+
+  /* ===== 悬浮快捷目录 ===== */
+  .nav-fab{position:fixed;right:20px;bottom:24px;z-index:60;width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,#3b5bdb,#7048e8);color:#fff;font-size:22px;box-shadow:0 8px 24px rgba(59,91,219,.45);display:flex;align-items:center;justify-content:center;border:2px solid #fff}
+  .nav-fab:hover{transform:scale(1.06)}
+  .nav-panel{position:fixed;right:20px;bottom:88px;z-index:61;width:270px;max-height:70vh;overflow-y:auto;background:#fff;border:1.5px solid var(--line);border-radius:16px;box-shadow:0 12px 40px rgba(30,40,90,.22);padding:14px;display:none}
+  .nav-panel.show{display:block;animation:fade .2s ease}
+  .nav-panel h4{font-size:13px;color:var(--brand);margin:10px 4px 7px;font-weight:800}
+  .nav-panel h4:first-child{margin-top:2px}
+  .nav-item{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:9px;font-size:14px;color:var(--ink);background:none;min-height:42px;border:1.5px solid transparent}
+  .nav-item:hover{background:var(--brand-soft);color:var(--brand);border-color:#dfe5ff}
+  .nav-item .ni-icon{margin-right:7px}
+  .nav-mask{position:fixed;inset:0;z-index:59;background:rgba(20,25,50,.28);display:none}
+  .nav-mask.show{display:block}
+
+  /* ===== 词汇学习 ===== */
+  .vocab-intro{background:linear-gradient(135deg,#eef1ff,#faf5ff);border:1.5px solid #e2e8ff;border-radius:var(--radius);padding:18px 22px;margin-bottom:18px;font-size:14px;color:var(--sub);line-height:1.9}
+  .vocab-intro b{color:var(--brand)}
+  .vocab-toolbar{background:#fff;border:1.5px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:16px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+  .vocab-toolbar .search{flex:1;min-width:180px;width:auto}
+  .vocab-stats{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+  .vocab-stats .vs{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px 18px;flex:1;min-width:120px;box-shadow:var(--shadow)}
+  .vocab-stats .vs b{font-size:24px;color:var(--brand);display:block;line-height:1.2}
+  .vocab-stats .vs span{font-size:12.5px;color:var(--sub)}
+  .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+  .vcard{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;transition:.2s;position:relative}
+  .vcard:hover{border-color:#c7d0f5;box-shadow:var(--shadow)}
+  .vcard.mastered{border-color:var(--green);background:linear-gradient(180deg,#fff,#f4fcf9)}
+  .vtop{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .vword{font-size:21px;font-weight:800;color:var(--ink);letter-spacing:.3px}
+  .vph{font-size:13px;color:#8a90a8}
+  .vpos{font-size:11px;font-weight:700;color:#7048e8;background:#f3f0ff;padding:2px 8px;border-radius:100px}
+  .vsrc{font-size:11px;font-weight:700;color:#1971c2;background:#e7f5ff;padding:2px 8px;border-radius:100px}
+  .vsrc.pred{color:#a67c00;background:#fff3bf}
+  .vmean{font-size:15px;color:var(--sub);margin-top:9px}
+  .vtip{font-size:12.5px;color:#7a6280;background:#faf6fc;border-left:3px solid #b197c9;padding:6px 10px;border-radius:0 8px 8px 0;margin-top:9px;line-height:1.6}
+  .vsen{font-size:13px;color:#444b66;background:#f8f9fd;border-left:3px solid #3b5bdb;border-radius:0 8px 8px 0;padding:9px 12px;margin-top:10px;line-height:1.7;display:none}
+  .vsen.show{display:block}
+  .vsen .vsen-meta{display:block;font-size:11px;color:#1971c2;margin-bottom:4px;font-weight:700}
+  .vsen mark{background:#ffe08a;color:#7a4f00;padding:0 2px;border-radius:3px;font-weight:700}
+  .vfoot{display:flex;gap:8px;align-items:center;margin-top:12px;flex-wrap:wrap}
+  .vbtn{font-size:12.5px;padding:8px 12px;border-radius:9px;border:1.5px solid var(--line);background:#fff;color:var(--sub);min-height:38px;font-weight:600}
+  .vbtn:hover{border-color:var(--brand);color:var(--brand)}
+  .vbtn.spell{background:var(--brand-soft);color:var(--brand);border-color:#dfe5ff}
+  .vbtn.master{margin-left:auto;color:#aab0c4}
+  .vbtn.master.done{color:var(--green);font-weight:800}
+  .vempty{text-align:center;padding:50px;color:var(--sub);display:none}
+  .vempty.show{display:block}
+
+  /* 拼写测试弹层 */
+  .spell-modal{position:fixed;inset:0;z-index:80;background:rgba(20,25,50,.5);display:none;align-items:center;justify-content:center;padding:20px}
+  .spell-modal.show{display:flex}
+  .spell-box{background:#fff;border-radius:18px;padding:28px 30px;width:100%;max-width:460px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+  .spell-box h3{font-size:18px;color:var(--brand);margin-bottom:6px}
+  .spell-box .shint{font-size:13.5px;color:var(--sub);margin-bottom:4px}
+  .spell-box .smean{font-size:22px;font-weight:800;color:var(--ink);margin:14px 0}
+  .spell-box .sph{font-size:14px;color:#8a90a8;margin-bottom:14px}
+  .spell-box input{width:100%;padding:14px 16px;border:2px solid var(--line);border-radius:11px;font-size:18px;outline:none;text-align:center;letter-spacing:1px}
+  .spell-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+  .spell-feedback{margin-top:14px;font-size:15px;font-weight:700;min-height:24px;text-align:center}
+  .spell-feedback.ok{color:var(--green)}.spell-feedback.no{color:#fa5252}
+  .spell-hintbox{margin-top:8px;font-size:17px;color:var(--brand);letter-spacing:3px;font-weight:800;text-align:center;min-height:22px;word-break:break-all}
+  .spell-actions{display:flex;gap:10px;margin-top:18px}
+  .btn.hint{background:#fff8e6;color:#b45309;border-color:#ffe08a}
+  .spell-actions .btn{flex:1}
+  .spell-prog{text-align:center;font-size:12.5px;color:var(--sub);margin-bottom:12px}
+
+  @media(max-width:640px){
+    h1{font-size:25px}.grid{grid-template-columns:1fr}.search{width:100%}
+    .viewtab{font-size:14px;padding:13px 6px}.qset{padding:17px 15px}
+    .qset-head h3{min-width:100%}.opt{font-size:14px;padding:12px}
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badge">CET-4 LISTENING · 通关宝典</div>
+    <h1>四级听力通关宝典</h1>
+    <p>183 句场景高频句精学 + 历年真题实战。逐句精讲连读、弱读与考点，真题库按考试年月标注来源，做完整套自动判分。</p>
+    <div class="stats">
+      <div class="stat"><b id="totalCount">0</b><span>精选句子</span></div>
+      <div class="stat"><b id="paperCount">0</b><span>套真题</span></div>
+      <div class="stat"><b id="qTotalHero">0</b><span>真题题目</span></div>
+      <div class="stat"><b id="masterCount">0</b><span>已掌握</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="viewtabs">
+    <button class="viewtab active" data-view="learn">📖 高频句精学</button>
+    <button class="viewtab" data-view="vocab">🔤 听力词汇</button>
+    <button class="viewtab" data-view="quiz">📝 历年真题实战 <span class="tab-dot">NEW</span></button>
+    <button class="viewtab" id="fullBtn" style="flex:0 0 auto">⛶ 全屏</button>
+  </div>
+
+  <div id="view-learn">
+    <div class="toolbar">
+      <div class="progress-wrap">
+        <div class="progress-label"><span>句子掌握进度</span><span id="progressText">0 / 0</span></div>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+      <input class="search" id="search" placeholder="🔍 搜索句子 / 释义…">
+      <button class="btn on" id="hideZhBtn">中文：遮蔽</button>
+      <button class="btn" id="speedBtn">语速：正常</button>
+      <button class="btn" id="ttsModeBtn" title="切换发音引擎">🔊 发音：自动</button>
+      <button class="btn btn-play" id="playAllBtn">▶ 连播本组</button>
+    </div>
+    <div class="tts-tip" id="ttsTip"></div>
+    <div class="part-title">PART 1 · 核心高频句 <span>按场景分类 · 覆盖四级听力全部话题，这些是"必听懂"的句子</span></div>
+    <div class="chips" id="chips1"></div>
+    <div id="groups1"></div>
+    <div class="part-title">PART 2 · 听力提升句 <span>句型 + 语音突破 · 搞定长难句、逻辑题和连读弱读</span></div>
+    <div class="chips" id="chips2"></div>
+    <div id="groups2"></div>
+    <div class="empty" id="empty">没有找到匹配的句子，换个关键词试试。</div>
+  </div>
+
+  <div id="view-quiz" style="display:none">
+    <div class="quiz-intro">
+      <b>📝 历年四级听力真题实战</b> · 按考试年月标注，每套听力题，Section A 新闻 / Section B 长对话 / Section C 篇章。<br>
+      流程：选套卷 → 点 ▶ 听原文 → 作答 → 立即看正误、定位句与解析。原文默认隐藏，点"查看原文"核对。<br>
+      💡 <b>重做建议：</b>做完后点 <b>🔀 打乱重做</b>——每题四个选项顺序打乱、正确答案字母同步变化，避免靠"记住答案字母"刷分，逼自己重新听、真巩固。
+    </div>
+    <div class="notice">
+      ⚠️ <b>关于真题来源：</b>共 8 套，年份跨度 <b>2020.12 – 2026.6</b>，题目与答案取自公开真题库（新东方、英语真题网、环球网校等公开整理版），原文为考生回忆版，个别字词可能有出入，已尽量校正。2025.6、2025.12、2026.6 为新近真题，其中 <b>2026.6 为考生回忆版，网上流传的两个答案版本选项字母略有出入</b>，本页以新东方汇总版为准。<b>星火等辅导书原题受版权保护，未直接照搬</b>，但整体按主流真题书体例（原文 + 定位句 + 解析）编排。做题以"听语音、抓关键词"为主，勿逐字背诵回忆版原文。
+    </div>
+    <div class="paper-bar">
+      <div class="row"><h3>选择套卷：</h3><span id="paperChips" style="display:flex;gap:10px;flex-wrap:wrap"></span></div>
+    </div>
+    <div class="scorebar">
+      <div class="sc">已答 <b id="qDone">0</b> / <span id="qTotal">0</span></div>
+      <div class="sc">答对 <b id="qRight">0</b></div>
+      <div class="sc">正确率 <b id="qRate">0%</b></div>
+      <div class="spacer"></div>
+      <button class="btn" id="shuffleQuiz" title">🔀 打乱重做</button>
+      <button class="btn" id="resetQuiz">↺ 重新做本套</button>
+    </div>
+    <div id="quizSets"></div>
+    <div class="result" id="quizResult">
+      <div class="big" id="resScore">0%</div>
+      <h3 id="resTitle">测试完成</h3>
+      <p id="resDesc" style="color:var(--sub)"></p>
+      <button class="btn on" id="resReset" style="margin-top:18px">↺ 再做一次</button>
+    </div>
+  </div>
+
+  <!-- ===== 听力词汇 ===== -->
+  <div id="view-vocab" style="display:none">
+    <div class="vocab-intro">
+      <b>🔤 四级听力核心词汇</b> · 共 <b id="vocabTotal">0</b> 词，其中 <b id="vocabFromPaper">0</b> 词直接来自 8 套真题原文（点"看原文"可对照出处），其余为常考预测词。<br>
+      每个词配 <b>音标 + 释义 + 助记考点</b>。含专门的 <b>🔢 数字时间</b> 板块（时间读法、teen/ty 辨析、频率倍数、价格费用），专攻听力数字陷阱。<br>
+      用"拼写测试"把"看得懂"变成"拼得出"——<b>记不起可按 💡 提示或直接回车</b>看首字母，边提示边记。
+    </div>
+    <div class="vocab-stats">
+      <div class="vs"><b id="vsTotal">0</b><span>词汇总数</span></div>
+      <div class="vs"><b id="vsMastered">0</b><span>已掌握</span></div>
+      <div class="vs"><b id="vsRemaining">0</b><span>待学习</span></div>
+      <div class="vs"><b id="vsSpellRight">0</b><span>拼写正确次数</span></div>
+    </div>
+    <div class="vocab-toolbar">
+      <input class="search" id="vocabSearch" placeholder="🔍 搜索单词 / 释义…">
+      <button class="btn on" id="vocabFilterAll">全部</button>
+      <button class="btn" id="vocabFilterPaper">真题词</button>
+      <button class="btn" id="vocabFilterPred">预测词</button>
+      <button class="btn" id="vocabFilterTodo">未掌握</button>
+      <button class="btn btn-play" id="vocabSpellAll">🔤 拼写闯关</button>
+    </div>
+    <div class="chips" id="vocabCats"></div>
+    <div class="vgrid" id="vocabGrid"></div>
+    <div class="vempty" id="vocabEmpty">没有匹配的词汇，换个筛选试试。</div>
+  </div>
+
+  <div class="method">
+    <h3>📌 四级听力正确使用姿势</h3>
+    <ol>
+      <li><b>精学区先打底：</b>点 ▶ 盲听 2-3 遍猜大意，再点中文核对；跟读模仿连读、弱读、失去爆破。</li>
+      <li><b>抓信号词：</b>but / however / so / because / in fact 后面往往是答案，转折和因果是命题重灾区。</li>
+      <li><b>真题按套做：</b>一套听力一次性听做完，对答案后重点看解析里的"定位句"，搞清楚答案是怎么从原文来的。</li>
+      <li><b>数字细节敏感：</b>时间、价格、编号、年份要能瞬间反应，注意 680 / 860 这类易混数字。</li>
+      <li><b>错题回炉：</b>把错题涉及的场景回到精学区找对应句型再听一遍，效率最高。</li>
+    </ol>
+  </div>
+  <footer>数据存于本地浏览器 · 建议每天精听 30 句 + 每周一套真题</footer>
+</div>
+
+<!-- 悬浮快捷目录 -->
+<div class="nav-mask" id="navMask"></div>
+<button class="nav-fab" id="navFab" title="快捷目录">☰</button>
+<div class="nav-panel" id="navPanel">
+  <h4>📖 Part 1 · 核心高频句</h4>
+  <div id="navPart1"></div>
+  <h4>✨ Part 2 · 听力提升句</h4>
+  <div id="navPart2"></div>
+  <h4>🔤 词汇 / 📝 真题</h4>
+  <button class="nav-item" data-goto="vocab"><span class="ni-icon">🔤</span>听力词汇学习</button>
+  <button class="nav-item" data-goto="quiz"><span class="ni-icon">📝</span>历年真题实战</button>
+</div>
+
+<!-- 拼写测试弹层 -->
+<div class="spell-modal" id="spellModal">
+  <div class="spell-box">
+    <div class="spell-prog" id="spellProg"></div>
+    <h3>🔤 拼写测试</h3>
+    <div class="shint">根据中文释义，拼出英文单词</div>
+    <div class="smean" id="spellMean"></div>
+    <div class="sph" id="spellPh"></div>
+    <input type="text" id="spellInput" placeholder="输入英文后按回车；不输入直接回车=看提示" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <div class="spell-feedback" id="spellFeedback"></div>
+    <div class="spell-hintbox" id="spellHintBox"></div>
+    <div class="spell-actions">
+      <button class="btn hint" id="spellHint" title="也可直接按 Tab 或 H 键">💡 提示</button>
+      <button class="btn" id="spellSkip">跳过</button>
+      <button class="btn on" id="spellSubmit">确认拼写</button>
+    </div>
+    <div style="margin-top:14px;text-align:center"><button class="master-btn" id="spellClose">✕ 关闭测试</button></div>
+  </div>
+</div>
+
+<script>
+const DATA = [
+  {part:1,cat:"校园生活",icon:"🎓",desc:"选课、考试、图书馆、论文、宿舍——场景出现率最高",tip:"重点抓 get the credit / due / postpone 等关键词",items:[
+    ["I'm thinking of taking the advanced writing course.","我在考虑选高级写作课。","think of 连读；take a course 选课","高频"],
+    ["You need to fulfill the requirement before graduation.","毕业前你得修满要求学分。","fulfill the 弱读连读；requirement 学分要求","场景"],
+    ["The professor postponed the quiz to next Monday.","教授把小测验推迟到下周一。","postponed 结尾 -ed 失去爆破","失爆"],
+    ["I'd like to check out these two books.","我想借这两本书。","check out 连读=借出；check out 也指结账/退房","高频"],
+    ["This book is due back on Friday.","这本书周五该还了。","due back 到期归还；due 常考","场景"],
+    ["She's working on her thesis proposal.","她在写论文开题报告。","thesis proposal 开题；work on 从事","场景"],
+    ["The registration deadline has been extended.","报名截止时间延长了。","deadline 截止；extended 结尾失爆","场景"],
+    ["I got a part-time job at the campus library.","我在校图书馆找了份兼职。","part-time 兼职；campus 重音在前","场景"],
+    ["Did you attend the lecture on Monday?","你周一去听讲座了吗？","Did you → Didja 连读；lecture 讲座","连读"],
+    ["The dormitory closes at eleven p.m.","宿舍晚上十一点关门。","dormitory 宿舍；注意时间细节","细节"],
+    ["He dropped out of school last semester.","他上学期退学了。","drop out 退学（≠drop by 顺便拜访）","易错"],
+    ["You have to pass the exam to get the credit.","你得通过考试才能拿到学分。","get the credit 拿学分；have to→hafta","弱读"],
+    ["I'm a sophomore majoring in Economics.","我是经济学专业大二学生。","sophomore 大二；freshman/sophomore/junior/senior","易错"],
+    ["The scholarship covers tuition and living expenses.","奖学金涵盖学费和生活费。","scholarship 奖学金；tuition 学费","场景"],
+    ["Could you explain the assignment again?","你能再讲一遍作业要求吗？","Could you → Couldja 连读","连读"],
+    ["She is applying for a study abroad program.","她在申请出国留学项目。","apply for 申请；program 项目","场景"],
+    ["The final exam accounts for forty percent of your grade.","期末考试占你成绩的百分之四十。","account for 占比；注意数字 40%","细节"],
+    ["I need to reschedule my appointment with the advisor.","我得重新安排和导师的预约。","reschedule 改期；appointment 预约","场景"]
+  ]},
+  {part:1,cat:"日常生活",icon:"🛒",desc:"购物、餐厅、租房、天气——生活化对话高频表达",tip:"注意 on sale / try on / rent 等生活场景词",items:[
+    ["How much does this cost?","这个多少钱？","does this 连读；问价高频句","高频"],
+    ["It's on sale — twenty percent off.","这个在打折，减价百分之二十。","on sale 打折（不是‘出售’）；20% off 减价","易错"],
+    ["Can I try this on?","我能试穿一下吗？","try on 试穿；try it on 连读","连读"],
+    ["I'd like a table for two, please.","我想要一张两人的桌子。","餐厅点座高频；table for two","高频"],
+    ["Could we have the bill, please?","我们能买单吗？","bill 英式 / check 美式，买单","易错"],
+    ["Do you have this in a bigger size?","这个有大一号的吗？","bigger size 大号；比较级细节","场景"],
+    ["I'm looking for an apartment near the subway.","我在找地铁附近的公寓。","look for 寻找；apartment 公寓","场景"],
+    ["The rent includes utilities.","租金包含水电费。","utilities 水电煤；include 包含","场景"],
+    ["It's supposed to rain this afternoon.","今天下午应该会下雨。","be supposed to 应该/预期","逻辑"],
+    ["I ran out of milk this morning.","我今早牛奶用完了。","run out of 用完；ran 过去式","高频"],
+    ["Would you mind turning down the music?","你介意把音乐调小点吗？","mind + doing；turn down 调低","建议"],
+    ["I'd rather stay in tonight.","今晚我宁愿待在家里。","stay in 待在家","态度"],
+    ["The nearest grocery store is two blocks away.","最近的杂货店有两个街区远。","block 街区；two blocks away 距离细节","细节"],
+    ["I made a reservation for seven o'clock.","我订了七点的位子。","make a reservation 预约；时间细节","细节"]
+  ]},
+  {part:1,cat:"交通出行",icon:"✈️",desc:"机场、车站、问路、订票——数字时间细节密集",tip:"航班号、登机口、时间几乎必考，要练瞬时反应",items:[
+    ["I'd like to book a one-way ticket to Beijing.","我想订一张去北京的单程票。","one-way 单程 / round-trip 往返","细节"],
+    ["The flight has been delayed due to bad weather.","航班因恶劣天气延误了。","due to 由于；delayed 延误；原因题","逻辑"],
+    ["Which gate is the flight departing from?","航班从哪个登机口起飞？","gate 登机口；注意编号细节","细节"],
+    ["I have a connecting flight in Beijing.","我在北京有转机。","connecting flight 中转航班","场景"],
+    ["Please fasten your seat belt.","请系好安全带。","fasten 结尾 -en 弱读；seat belt","场景"],
+    ["Does this bus go to the city center?","这趟公交去市中心吗？","Does this → Doesdis 连读","连读"],
+    ["The train arrives at platform six.","火车到达六号站台。","platform 站台；数字 six 细节","细节"],
+    ["How often does the subway run?","地铁多久一班？","how often 问频率；run 运行","高频"],
+    ["Excuse me, how can I get to the station?","打扰一下，车站怎么走？","get to 连读=到达；问路高频","高频"],
+    ["Go straight and turn left at the second crossing.","直走，在第二个路口左转。","turn left 左转；second 顺序细节","细节"],
+    ["It's within walking distance.","走路就能到。","within walking distance 步行可达","场景"],
+    ["I'd like to rent a car for three days.","我想租辆车三天。","rent 租；for three days 时长","细节"],
+    ["The traffic is really heavy today.","今天交通很堵。","heavy traffic 拥堵（不是‘重’）","易错"],
+    ["We're stuck in traffic for an hour.","我们堵车堵了一小时。","be stuck in 卡住；时长细节","场景"]
+  ]},
+  {part:1,cat:"求职职场",icon:"💼",desc:"面试、工作、会议——问答逻辑与自我介绍",tip:"面试问题后常跟理由，注意 because / since",items:[
+    ["Could you tell me a little about yourself?","你能简单介绍一下自己吗？","a little about 连读；面试开场高频","高频"],
+    ["What are your strengths and weaknesses?","你的优点和缺点是什么？","strengths / weaknesses 常考名词","场景"],
+    ["I'm looking for a challenging position.","我在找一个有挑战性的职位。","look for 寻找；position 职位","场景"],
+    ["Do you have any experience in this field?","你有这个领域的经验吗？","experience 经验；in this field 领域","高频"],
+    ["The salary is negotiable.","薪水可以商量。","negotiable 可协商；salary 薪水","场景"],
+    ["When can you start working?","你什么时候能开始工作？","start working 开始工作；时间问题","细节"],
+    ["I'm available immediately.","我可以马上到岗。","available 有空/可获得；immediately 立刻","场景"],
+    ["Why do you want to work for our company?","你为什么想来我们公司？","why 问原因；回答多含 because","逻辑"],
+    ["I'm a team player.","我有团队精神。","team player 固定表达","态度"],
+    ["I'm fluent in English and French.","我英语和法语都很流利。","be fluent in 流利；语言细节","细节"],
+    ["Do you have any questions for us?","你有什么问题要问我们吗？","面试收尾高频；注意反问环节","高频"],
+    ["I'll contact you within a week.","我会在一周内联系你。","contact 联系；within a week 时间细节","细节"]
+  ]},
+  {part:1,cat:"社交礼仪",icon:"🤝",desc:"邀请、致谢、道歉、祝愿——语气与言外之意",tip:"委婉拒绝与反话是态度题常考，注意 I'd love to, but…",items:[
+    ["Would you like to come to my party?","你愿意来我的派对吗？","Would you → Wouldja 连读；邀请高频","连读"],
+    ["I'd love to, but I'm afraid I can't make it.","我很想去，但恐怕来不了。","but 后是重点=拒绝；make it 赶到","逻辑"],
+    ["Sorry, I'm late — I got held up in traffic.","抱歉我迟到了，路上堵车了。","get held up 被耽搁；解释原因","逻辑"],
+    ["It's really nice of you to help me.","你真好，帮了我。","It's nice of you 感谢固定句式","态度"],
+    ["Thanks for inviting me.","谢谢邀请我。","thanks for + doing；邀请回应","高频"],
+    ["Congratulations on your promotion!","恭喜你升职！","congratulations on 祝贺；promotion 晋升","场景"],
+    ["I'm sorry to hear that.","听到这个消息我很难过。","同情固定表达；听到坏消息用","态度"],
+    ["Could you do me a favor?","你能帮我个忙吗？","do me a favor 帮忙；高频请求","高频"],
+    ["That's very kind of you.","你真是太好了。","kind of you 夸赞；kind of 也表‘有点’","易错"],
+    ["Let's keep in touch.","我们保持联系吧。","keep in touch 保持联系","场景"],
+    ["Nice to meet you — likewise.","很高兴认识你——我也是。","likewise 我也是；社交回应","场景"],
+    ["Please give my regards to your family.","请代我向你家人问好。","give regards to 代问好","场景"]
+  ]},
+  {part:1,cat:"电话通讯",icon:"📞",desc:"打电话、留言、转接、预约——固定套语",tip:"电话场景看不到人，全靠固定句式判断身份和意图",items:[
+    ["May I speak to Mr. Smith, please?","请问我可以和史密斯先生通话吗？","电话开场高频；May I 礼貌请求","高频"],
+    ["Hold on a second — I'll transfer you.","稍等，我帮你转接。","hold on 稍等；transfer 转接","场景"],
+    ["I'm sorry, he's not available right now.","抱歉，他现在没空。","not available 不在/没空","场景"],
+    ["Can I leave a message?","我能留个口信吗？","leave a message 留言；高频","高频"],
+    ["Could you ask him to call me back?","能让他给我回电话吗？","call back 回电；ask sb to do","高频"],
+    ["The line is busy right now.","现在电话占线。","line is busy 占线","场景"],
+    ["I'm afraid you've dialed the wrong number.","恐怕你拨错号了。","wrong number 错号；dialed 拨号","场景"],
+    ["Sorry, I didn't catch your name.","抱歉，我没听清你的名字。","catch 听清/听懂；高频口语","易错"],
+    ["Could you speak up a little?","你能说大声一点吗？","speak up 大声点；a little 委婉","建议"],
+    ["I'll put you through to the manager.","我帮你转接经理。","put through 接通/转接","场景"]
+  ]},
+  {part:1,cat:"医疗健康",icon:"🏥",desc:"看病、症状、医嘱、预约——医患对话",tip:"症状词和 twice a day 类医嘱是细节题常客",items:[
+    ["What seems to be the problem?","你哪里不舒服？","医生开场白；=What's wrong","高频"],
+    ["I've got a headache and a sore throat.","我头疼、嗓子疼。","headache 头疼；sore throat 嗓子疼","场景"],
+    ["How long have you been feeling like this?","你这样多久了？","how long 问时长；现在完成进行","细节"],
+    ["Take this medicine twice a day.","这个药一天吃两次。","twice a day 一天两次；医嘱细节","细节"],
+    ["I'd like to make an appointment with the doctor.","我想预约医生。","make an appointment 预约","高频"],
+    ["Are you allergic to any medication?","你对什么药物过敏吗？","be allergic to 对…过敏；medication 药物","场景"],
+    ["Get plenty of rest and drink more water.","多休息、多喝水。","plenty of 大量；连读 plenty_ov","连读"],
+    ["The symptoms should disappear in a few days.","症状几天后应该会消失。","symptom 症状；in a few days 时间","细节"],
+    ["I'm feeling much better now, thank you.","我现在感觉好多了，谢谢。","much better 好多了（much 修饰比较级）","场景"],
+    ["You need to have a physical examination.","你需要做一次体检。","physical examination 体检","场景"]
+  ]},
+  {part:1,cat:"银行邮局",icon:"🏦",desc:"开户、汇率、取款、寄件——金融服务",tip:"数字、利率、汇率是核心考点，注意 percent 读法",items:[
+    ["I'd like to open a savings account.","我想开一个储蓄账户。","savings account 储蓄账户；checking 支票账户","易错"],
+    ["What's the exchange rate today?","今天的汇率是多少？","exchange rate 汇率；注意数字","细节"],
+    ["Could you withdraw two hundred dollars for me?","能帮我取两百美元吗？","withdraw 取款；withdraw 也有撤退义","易错"],
+    ["I want to send this package to Shanghai.","我想把这个包裹寄到上海。","send a package 寄包裹","场景"],
+    ["How much is the postage?","邮费多少钱？","postage 邮费（≠post 邮政）","易错"],
+    ["Please fill out this form.","请填这张表。","fill out 填写；fill out 连读","连读"],
+    ["Do you have any identification?","您有身份证件吗？","identification 身份证（=ID）","场景"],
+    ["The interest rate is currently two point five percent.","目前利率是百分之二点五。","interest rate 利率；2.5 读法 two point five","细节"]
+  ]},
+  {part:1,cat:"新闻播报",icon:"📰",desc:"四级听力新闻题——客观陈述、事实细节",tip:"新闻首句往往是主旨；注意 According to / officials said",items:[
+    ["According to the report, the economy grew steadily.","据报道，经济稳步增长。","according to 根据；新闻主旨信号","高频"],
+    ["The incident took place on Monday morning.","事件发生在周一早上。","take place 发生；时间细节","细节"],
+    ["No casualties were reported in the accident.","事故中没有人员伤亡的报道。","casualty 伤亡；新闻高频词","场景"],
+    ["Officials said the situation is under control.","官员称局势已得到控制。","officials said 消息来源；under control","高频"],
+    ["The company announced a new policy last week.","公司上周宣布了一项新政策。","announce 宣布；last week 时间","细节"],
+    ["Rescue teams arrived at the scene immediately.","救援队立即赶到现场。","rescue team 救援队；scene 现场","场景"],
+    ["The number of visitors has increased by ten percent.","游客数量增加了百分之十。","increase by 增加；by 后是幅度","细节"],
+    ["Authorities are investigating the cause of the fire.","当局正在调查火灾原因。","authority 当局；investigate 调查","场景"],
+    ["The conference will be held in Paris next month.","会议下月将在巴黎举行。","be held 举行；地点时间细节","细节"],
+    ["Heavy rain caused significant damage to the crops.","暴雨对农作物造成严重损害。","significant 重大的；cause 导致","逻辑"],
+    ["The government plans to reduce pollution by 2030.","政府计划到2030年减少污染。","by + 年份 截止时间；数字细节","细节"],
+    ["The entire process may take several months to complete.","整个过程可能需要几个月才能完成。","take + 时间；may 表推测","逻辑"]
+  ]},
+  {part:2,cat:"建议与请求",icon:"💡",desc:"委婉建议、请求、提议——高频功能句型",tip:"建议句后常有理由，答案常在 Why not / had better 之后",items:[
+    ["Why don't you take a break?","你为什么不休息一下？","Why don't you 提建议= take a break 休息","建议"],
+    ["How about going for a walk?","去散步怎么样？","How about + doing 提建议","建议"],
+    ["You'd better see a doctor.","你最好去看看医生。","had better 最好；后接动词原形","建议"],
+    ["If I were you, I'd accept the offer.","如果我是你，我会接受这个提议。","If I were you 虚拟语气建议","虚拟"],
+    ["I suggest that we leave early.","我建议我们早点出发。","suggest that +(should)+动词原形","虚拟"],
+    ["Would you mind closing the window?","你介意关窗吗？","mind + doing；回答‘No, not at all’表不介意","易错"],
+    ["Could you possibly help me with this?","你能帮我一下吗？","possibly 加强委婉语气","建议"],
+    ["It might be a good idea to start now.","现在开始可能是个好主意。","might be 委婉推测","态度"],
+    ["I wonder if you could give me a ride.","不知你能否载我一程。","I wonder if 委婉请求；give a ride 搭车","建议"],
+    ["Let me give you a hand.","让我帮你一把。","give sb a hand 帮忙；give_ya 连读","连读"],
+    ["You may as well tell him the truth.","你不妨告诉他真相。","may as well 不妨=had better","易错"],
+    ["What if we miss the last bus?","要是错过末班车怎么办？","What if 假设；miss 错过","逻辑"]
+  ]},
+  {part:2,cat:"转折与因果",icon:"🔄",desc:"but / however / because / so——命题最密集的逻辑",tip:"听到 but / however 立刻竖起耳朵，后面通常是正确答案",items:[
+    ["I wanted to go, but it started raining.","我想去，但天开始下雨了。","but 后是重点=没去成","逻辑"],
+    ["Although he was tired, he kept working.","尽管很累，他还是继续工作。","although 不与 but 连用（中式英语易错）","易错"],
+    ["The flight was canceled because of the storm.","因为暴风雨航班取消了。","because of + 名词；because + 句子","逻辑"],
+    ["She was late, so she missed the beginning.","她迟到了，所以错过了开头。","so 引导结果","逻辑"],
+    ["I like the color; however, it's too expensive.","我喜欢这颜色，然而太贵了。","however 转折；常作态度题信号","逻辑"],
+    ["Despite the difficulty, they succeeded.","尽管有困难，他们还是成功了。","despite + 名词（不接从句）","易错"],
+    ["The meeting was postponed as a result of the delay.","由于延误，会议推迟了。","as a result of 由于=because of","逻辑"],
+    ["He didn't study; therefore, he failed the exam.","他没学习，因此考试没过。","therefore 因此；结果信号","逻辑"],
+    ["On the contrary, I quite agree with you.","相反，我相当同意你。","on the contrary 相反","逻辑"],
+    ["There is no doubt that hard work pays off.","毫无疑问努力会有回报。","no doubt that 同位语从句","态度"],
+    ["Since you're here, let's begin.","既然你来了，我们就开始吧。","since 既然（≠自从，看语境）","易错"],
+    ["In addition to English, she speaks French.","除英语外，她还会说法语。","in addition to 除…之外（还）","逻辑"]
+  ]},
+  {part:2,cat:"观点态度",icon:"🎯",desc:"同意、反对、推测、评价——态度题关键句",tip:"I can't agree more = 完全同意；反话和委婉否定最容易丢分",items:[
+    ["As far as I'm concerned, it's a good idea.","就我而言，这是个好主意。","as far as I'm concerned 就我认为","态度"],
+    ["In my opinion, the plan is impractical.","在我看来，这计划不切实际。","in my opinion 观点信号；impractical","态度"],
+    ["I can't agree with you more.","我完全同意你的看法。","注意：是‘非常同意’不是‘不同意’","易错"],
+    ["I'm not so sure about that.","我对此不太确定。","委婉质疑=不完全同意","态度"],
+    ["To be honest, I don't really like it.","说实话，我不太喜欢。","to be honest 说实话；常引出真实态度","态度"],
+    ["From my point of view, it's worth trying.","从我的角度看，值得一试。","worth doing 值得做","态度"],
+    ["I have mixed feelings about the news.","我对这消息心情复杂。","mixed feelings 喜忧参半","态度"],
+    ["That's just what I was thinking.","我正是这么想的。","表强烈赞同","态度"],
+    ["I couldn't care less.","我一点都不在乎。","=我毫不关心（易被误解）","易错"],
+    ["Generally speaking, the answer is yes.","一般来说，答案是肯定的。","generally speaking 总体而言","态度"]
+  ]},
+  {part:2,cat:"虚拟与倒装",icon:"✨",desc:"虚拟语气、倒装句——长难句理解的拦路虎",tip:"听懂结构比背单词更重要，抓住 had / were / only / never 开头",items:[
+    ["If I had known, I would have told you.","要是当时知道，我就告诉你了。","与过去相反的虚拟：had done / would have done","虚拟"],
+    ["I wish I were taller.","我希望我个子更高些。","wish 后虚拟，be 动词用 were","虚拟"],
+    ["It's high time we left.","我们该走了。","It's high time + 过去式（虚拟）","虚拟"],
+    ["Had I been there, I would have helped.","要是我在那儿，我会帮忙的。","省略 if 的倒装：Had I = If I had","倒装"],
+    ["Only then did I realize the truth.","直到那时我才意识到真相。","Only+状语开头，主句部分倒装","倒装"],
+    ["Never have I seen such a beautiful place.","我从未见过这么美的地方。","否定词开头倒装：Never have I","倒装"],
+    ["So busy is he that he has no time.","他如此忙以至于没时间。","So+形容词开头倒装","倒装"],
+    ["The teacher suggested that we read more.","老师建议我们多读书。","suggest 后虚拟省略 should","虚拟"],
+    ["It is important that she be on time.","她准时到场很重要。","important that + (should) be 虚拟","虚拟"],
+    ["If only I could speak fluent English!","要是我英语流利就好了！","if only 但愿/要是…就好","虚拟"],
+    ["Were it not for your help, I'd have failed.","要不是你的帮助，我早就失败了。","Were it not for = If it were not for","倒装"],
+    ["He talks as if he knew everything.","他说起话来好像什么都知道。","as if 后虚拟语气","虚拟"]
+  ]},
+  {part:2,cat:"连读与弱读",icon:"🔊",desc:"gonna / wanna / didja——听力‘听不清’的根源",tip:"这些是母语者真实发音；会读才会听，务必跟读模仿",items:[
+    ["What are you going to do?","你打算做什么？","going to → gonna /gənə/","连读"],
+    ["I want to go home now.","我现在想回家。","want to → wanna /wɒnə/","连读"],
+    ["Did you get it?","你拿到了吗？","Did you → didja；get it 辅元连读","连读"],
+    ["Let me give you a hand.","让我帮你一把。","give you → givya /gɪvjə/","连读"],
+    ["Turn off the light, please.","请把灯关了。","turn off 辅元连读；light 中 t 失爆","失爆"],
+    ["Not at all.","一点也不/不客气。","not at all 三词连读成 /nɒtætɔːl/","连读"],
+    ["A cup of tea, please.","请来一杯茶。","a cup of → a cuppa /ˈkʌpə/","连读"],
+    ["Good morning, everyone.","大家早上好。","good 结尾 d 失去爆破","失爆"],
+    ["I don't know about that.","我不知道那件事。","don't 中 t 失爆；about 弱读","失爆"],
+    ["What time is it now?","现在几点了？","what time 失爆；is it 连读；is 弱读","连读"],
+    ["She's been working here for years.","她在这里工作好几年了。","been /bɪn/ 弱读；for /fə/ 弱读","弱读"],
+    ["Can you tell me the way?","你能告诉我怎么走吗？","Can you → Canya /kənjə/","连读"],
+    ["He's going to be late again.","他又要迟到了。","going to → gonna；be 弱读成 /bi/","弱读"],
+    ["I'd like a sandwich and a coffee.","我想要一个三明治和一杯咖啡。","and 弱读成 /ən/ 甚至 /n/","弱读"],
+    ["Check it out before you buy.","买之前先看看。","check it out 连读成 /tʃekɪt aʊt/","连读"]
+  ]},
+  {part:2,cat:"数字与细节",icon:"🔢",desc:"时间、日期、价格、编号、年份——细节题必考",tip:"数字要练到不翻译直接反应；注意 a quarter / ten to / point",items:[
+    ["The meeting starts at a quarter past nine.","会议九点一刻开始。","a quarter past nine = 9:15","细节"],
+    ["It's ten to eight now.","现在七点五十。","ten to eight = 7:50（不是8:10）","易错"],
+    ["The train leaves from platform six.","火车从六号站台发车。","platform six 编号细节","细节"],
+    ["The deadline is October fifteenth.","截止日期是十月十五日。","日期读法：October the fifteenth","细节"],
+    ["She lives at two thirty-five Park Street.","她住在公园街235号。","门牌号逐个读：two-three-five","细节"],
+    ["The flight lasts two and a half hours.","飞行持续两个半小时。","two and a half hours 时长","细节"],
+    ["It costs forty-five dollars in total.","总共花费四十五美元。","in total 总共；价格细节","细节"],
+    ["The office opens at eight thirty sharp.","办公室八点半准时开门。","sharp 表示‘整/准’","易错"],
+    ["He was born in nineteen eighty-five.","他出生于1985年。","年份读法：nineteen eighty-five","细节"],
+    ["The exam is on the third of June.","考试在六月三日。","the third of June 日期","细节"],
+    ["We have a thirty-minute break.","我们有三十分钟的休息。","thirty-minute 作定语用单数","细节"],
+    ["Room three oh two is on the third floor.","302房间在三楼。","房号 302 读 three-o-two；楼层细节","细节"]
+  ]}
+];
+
+/* ============ 历年真题（题目与答案取自公开真题库，原文为公开回忆版整理） ============ */
+const PAPERS = [
+{id:"202112",date:"2021.12",set:"第1套",source:"新东方 / 英语真题网",sections:[
+  {type:"新闻",title:"News Report 1 · 美联航送错宠物狗",audio:"United Airlines has apologized for mistakenly shipping an American family's pet dog thousands of miles in the wrong direction to Japan. The dog owner's beloved 10-year-old dog named Buddy took an unexpected 16-hour flight to Tokyo following a mix-up by the airline. The family were moving to Texas. But when they arrived at the cargo facility, they found a stranger's dog waiting in Buddy's place. Both dogs had been sent to the wrong destinations on connecting flights from Denver, with Buddy mistakenly sent to Japan instead. Buddy was given a physical checkup and then sent back to the United States on a private charter jet. We have notified our customers that their pets arrived safely and we will arrange to return the pets to them as soon as possible, a spokesperson said.",
+   qs:[
+    {q:"What does the news report say about United Airlines?",opts:["It found a pet dog on board a plane to a city in Texas.","It had one of its cargo planes land at a wrong airport.","It sent two dogs to the wrong destinations.","It had two of its domestic flights mixed up."],a:2,why:"新闻说两只狗都被送错目的地，选项 C 与原文一致。",loc:"Both of the dogs had been sent to the wrong destinations..."},
+    {q:"What did the spokesperson say they would do after the incident?",opts:["Correct their mistake as soon as possible.","Give the two pets a physical checkup.","Hire a charter jet to bring the pets back.","Send another plane to continue the flight."],a:0,why:"发言人说会尽快把宠物归还主人，即尽快纠正错误。B、C 是已发生的事实，不是承诺。",loc:"...arrange to return the pets to them as soon as possible."}
+   ]},
+  {type:"新闻",title:"News Report 2 · 小象出生",audio:"Officials at Reid Park Zoo in Tucson, Arizona are celebrating the birth of a baby elephant. The baby was born on Monday. It is a female and weighs nearly 130 kilograms. Semba, her mother, is a 30-year-old African elephant. The pregnancy lasted 22 months. Officials describe the baby as healthy, standing and nursing. The baby hasn't been given a name yet. Semba has given birth before. During this pregnancy she was closely monitored. Dr. Sue Tygielski said the elephant's birth went smoothly and there were no complications. The new baby expands the zoo's elephant herd to six.",
+   qs:[
+    {q:"What do we learn about the mother elephant Semba?",opts:["She weighs 130 kilograms.","She has had babies before.","She was brought from Africa.","She has a big family of six."],a:1,why:"130公斤指小象，six指象群数量，母象是‘生过宝宝’。",loc:"Semba has given birth before."},
+    {q:"What does the report say about the birth of the baby elephant?",opts:["It took 22 hours.","It had some complications.","It was smooth.","It was monitored by Dr. Sue Tygielski."],a:2,why:"出生过程顺利无并发症；注意原文是22 months不是22 hours。",loc:"...went smoothly and that there were no complications."}
+   ]},
+  {type:"新闻",title:"News Report 3 · 海滩餐厅找回戒指",audio:"Three years ago, a couple was enjoying a meal at a beach restaurant. The restaurant was built on a wooden structure above the seawater. During the meal, the man's wedding ring slipped off his finger and fell through the wooden floorboards, apparently lost forever. Recently, the restaurant manager Ryan Krivoy decided to replace the wooden deck and found an old gold coin, some bills and a silver wedding ring while replacing the deck. The waitress Sasha Formica posted a picture of the ring on Facebook. The post was shared about five thousand times. Three days later, the wife called to claim the ring. The restaurant mailed it back. Meanwhile, the coin was from 1855 and worth as much as two thousand dollars.",
+   qs:[
+    {q:"What do we learn about the restaurant?",opts:["It enjoyed great popularity.","It started business three years ago.","It was frequented by newly-weds.","It was built above the seawater."],a:3,why:"餐厅建在海水中上方的木质结构上；three years ago 指用餐时间不是开业。",loc:"The restaurant was built on a wooden structure above the seawater."},
+    {q:"What did the restaurant manager decide to do recently?",opts:["Expand his business on the beach.","Replace the restaurant's wooden deck.","Post a picture of his restaurant online.","Celebrate his silver wedding anniversary."],a:1,why:"经理决定更换木质地板；在Facebook发帖的是女服务员，注意人物混淆。",loc:"...decided to replace the wooden deck."},
+    {q:"What did the waitress do about the recovered ring?",opts:["She sold it for two thousand dollars.","She took it to the restaurant manager.","She posted its picture on Facebook.","She returned it to its owner right away."],a:2,why:"女服务员把戒指照片发到Facebook；2000美元是金币不是戒指。",loc:"...posted a picture of the ring on Facebook."}
+   ]},
+  {type:"长对话",title:"Long Conversation 1 · 猎鸭之争",audio:"I can't believe that duck hunting is still legal in so many parts of the world. The scientific evidence from countries like Australia, Canada and the USA clearly indicates a decline in the birds' numbers. But their habitats have been shrinking in recent decades because of the droughts. Yet there's no commercial farming of these birds nowadays. Their meat is hardly eaten in Western countries. Wild ducks have never been popular with farmers like my grandfather anyway, because they sometimes destroy crops. In fact, farmers used to poison them in large numbers.",
+   qs:[
+    {q:"What are the speakers talking about in this conversation?",opts:["The number of ducks has declined sharply in recent years.","Climate change has little effect on the lives of wild ducks.","Duck meat is not eaten in Australia, Canada and the U.S.","Duck hunting remains legal in many parts of the world."],a:3,why:"女士难以置信的是很多地方猎鸭仍合法，对话由此展开。",loc:"I can't believe that duck hunting is still legal..."},
+    {q:"What has caused the shrinking of ducks' habitats in Australia?",opts:["Droughts.","Bushfires.","Farming.","Hunting."],a:0,why:"栖息地缩小是因为干旱 droughts；hunting 是数量下降的原因，别混。",loc:"...habitats have been shrinking ... because of the droughts."},
+    {q:"Why is there no commercial farming of ducks and geese?",opts:["They are not easy to domesticate.","Their meat is not that popular.","It is not environmentally friendly.","It is not considered cost-effective."],a:1,why:"因为西方国家几乎不吃鸭鹅肉，即不太受欢迎。",loc:"Their meat is hardly eaten in Western countries."},
+    {q:"What did farmers in the woman's grandfather's time do?",opts:["They hunted ducks as a traditional sport.","They killed wild ducks and geese for food.","They raised ducks and geese for their eggs.","They poisoned wild ducks in large numbers."],a:3,why:"农民过去大量毒杀野鸭，因为野鸭破坏庄稼。",loc:"...farmers used to poison them in large numbers."}
+   ]},
+  {type:"长对话",title:"Long Conversation 2 · 刷房子的烦恼",audio:"OK, Miss Bright. I've finished calculating. Well, the total cost of painting your house would be three thousand dollars. That's more than I expected. But does that mean I could not live here in my own house during those two days? That is correct. I would have to stay with a friend or check into a hotel. I'm starting to realize that painting my house is far more troublesome than I had anticipated.",
+   qs:[
+    {q:"What is the woman planning to do?",opts:["Have her house repainted.","Replace some of her old furniture.","Move into a newly-painted house.","Calculate the cost of the paint job."],a:0,why:"全篇围绕给房子重新刷漆展开，选A。",loc:"...the total cost of painting your house..."},
+    {q:"What is the woman's main concern?",opts:["How long the work will take.","How much the work will cost.","How the paint job is to be done.","How many workers are needed."],a:1,why:"听到3000美元后说超出预期，最关心费用。",loc:"That's more than I expected."},
+    {q:"What will the woman have to do during the paint job?",opts:["Cover up her furniture.","Ask some friends for help.","Stay somewhere else.","Oversee the work herself."],a:2,why:"刷漆期间不能住在自己房子里，得住朋友家或酒店。",loc:"I would have to stay with a friend or check into a hotel."},
+    {q:"What has the woman come to realize?",opts:["She could have asked a friend for help.","Painting a house involves more trouble than she thought.","She should have repainted much earlier.","Moving furniture is harder than the paint job."],a:1,why:"她意识到刷房子比预想麻烦得多。",loc:"...painting my house is far more troublesome than I had anticipated."}
+   ]},
+  {type:"篇章",title:"Passage 1 · 家庭作业的目的",audio:"Homework is an important part of schooling, but the purposes of giving children homework will change as they grow older. At the primary level, the main aim is to cultivate good habits like learning to plan and exercising self-discipline. As children progress, homework helps them consolidate what they have learned. When helping children with homework, parents should create an ideal working environment. When there are several different assignments, make sure they begin with one they enjoy, so it seems easy to get started. It's best to take on the most difficult task second, once they are settled.",
+   qs:[
+    {q:"What is the main aim of homework at the primary level?",opts:["To cultivate good habits.","To prepare for secondary school.","To review what is learned in class.","To stimulate interest in learning."],a:0,why:"小学阶段主要目的是培养好习惯，如计划和自律。",loc:"At the primary level, the main aim is to cultivate good habits."},
+    {q:"What should parents do to help with homework?",opts:["Discuss academic achievements with them.","Create an ideal study environment for them.","Allow them to learn independently.","Check their homework promptly."],a:1,why:"家长应创造理想的学习环境。",loc:"Creating an ideal working environment..."},
+    {q:"What should children do when there are several assignments?",opts:["Finish them before they get tired.","Tackle the most difficult task first.","Start with something they enjoy.","Focus on the most important ones."],a:2,why:"先从喜欢的一项开始，最难的放第二个，别选B。",loc:"...begin with one they enjoy, so it seems easy to get started."}
+   ]},
+  {type:"篇章",title:"Passage 2 · 体重奖金公平吗",audio:"Workers at Mexican Oil Company will receive a health incentive of almost three hundred dollars a year if they meet certain body weight standards. To qualify for the bonus, they must maintain a healthy weight. Some experts say the policy is inconsistent with the science of body weight regulation. That means weight can be hard for individuals to control, which makes the bonus unfair. A more productive method of encouraging health among employees is to promote healthy behaviors.",
+   qs:[
+    {q:"Who will receive the health incentive?",opts:["Workers who meet its body weight standards.","Workers who can lose 30 pounds in a year.","Workers who try the hardest to lose weight.","Workers who are in the top 10% of the slimmest."],a:0,why:"奖金条件是达到体重标准。",loc:"...if they meet certain body weight standards."},
+    {q:"How do critics view the bonus policy?",opts:["Impractical.","Inconsistent.","Unmanageable.","Unfair."],a:3,why:"批评者认为体重难以个人控制，因此奖金不公平。",loc:"...which makes the bonus unfair."},
+    {q:"What do experts suggest?",opts:["Offer them much fatter bonuses.","Improve working environment.","Encourage healthy behaviors.","Provide free lunch and snacks."],a:2,why:"专家建议促进健康行为，而非发奖金。",loc:"...is to promote healthy behaviors."}
+   ]},
+  {type:"篇章",title:"Passage 3 · 左撇子的困境",audio:"Campaigners have warned that the British government is not doing enough to prevent left-handed pupils from falling behind their peers. They claim that thousands of children are still being penalized for being left-handed. Studies in recent years show that left-handed children are more likely to suffer with learning difficulties and their scores are lower on IQ tests. They want the Department of Education to record which children are left-handed and what their educational attainments are, since they make up some ten percent of the population. Campaigners point out that a high percentage of the prison population is left-handed. They say these numbers are unusually high and ask why it is the case.",
+   qs:[
+    {q:"Why do campaigners criticize the British government?",opts:["It has not done enough to help left-handed children.","It has treated left-handed children as disabled.","It has not built facilities for the left-handed.","It has ignored campaigns on behalf of the left-handed."],a:0,why:"政府没有采取足够行动帮助左撇子学生。",loc:"...not doing enough to prevent left-handed pupils from falling behind."},
+    {q:"What do studies show about left-handed children?",opts:["They are as intelligent as other children.","They have a distinctive style of handwriting.","They sometimes have psychological problems.","They tend to have more difficulties in learning."],a:3,why:"研究显示左撇子儿童更可能有学习困难。",loc:"...more likely to suffer with learning difficulties..."},
+    {q:"What do campaigners want the Department of Education to do?",opts:["Punish teachers discriminating against left-handers.","Lay more emphasis on mental health.","Encourage professional skills.","Keep track of left-handed children's school performance."],a:3,why:"希望教育部记录左撇子儿童及其学业成绩，即追踪其表现。",loc:"...record which children are left-handed and what their educational attainments are."},
+    {q:"What question do campaigners raise about left-handed prisoners?",opts:["How they can be reduced in number.","Why their numbers are so high.","What percentage they account for.","If their percentage keeps increasing."],a:1,why:"他们想知道为何监狱中左撇子比例如此高。",loc:"...these prison numbers are unusually high and ask why it is the case."}
+   ]}
+]},
+{id:"202206",date:"2022.6",set:"第1套",source:"新东方在线",sections:[
+  {type:"新闻",title:"News Report 1 · 含糖饮料研究",audio:"A new study finds that beverages containing added sugar might be harmful. In the study, researchers analyzed information from over eighty thousand women and thirty-seven thousand men. Participants worked in the health profession. They were followed for approximately three decades. They completed surveys about their diet every four years. The more beverages containing added sugar that people drink, the greater their risk of death was during the study period. These beverages included soda, energy drinks and sports drinks. Beverages like pure fruit juice, which are sweet but do not contain added sugar, were not part of the study. The scientists say their results support limiting beverages with added sugar. They argue we should replace them with other drinks, with water being the best choice.",
+   qs:[
+    {q:"What do we learn about the new study from the news report?",opts:["It studied the effects of exercise on sleep.","Its participants came from various walks of life.","Its findings confirmed those of previous studies.","It ran for as long as some thirty years."],a:3,why:"参与者被跟踪约三十年；他们都是健康行业从业者，并非各行各业。",loc:"They were followed for approximately three decades."},
+    {q:"What is the scientists' recommendation?",opts:["Eating more vegetables instead of meats.","Drinking water instead of beverages with added sugar.","Consuming more energy drinks and sports drinks.","Forming the habit of exercising regularly."],a:1,why:"科学家建议用其他饮料替代，水是最佳选择。",loc:"...replace them with other drinks, with water being the best choice."}
+   ]},
+  {type:"新闻",title:"News Report 2 · 德国找回名画",audio:"German police appealed Friday for information about the possible owners of two 17th-century oil paintings. Police said a 64-year-old man found the paintings in a garbage pile at a highway rest stop last month. He later handed them in to the Cologne police. An initial assessment by an art expert concluded the two framed paintings were originals, police said. One is a landscape painted by the Italian artist Pietro Bellotti, dating to 1665. The other is a painting of a boy by the 17th-century Dutch artist Samuel van Hoogstraten, date unknown. Their combined worth is estimated to be around one million euros.",
+   qs:[
+    {q:"What did German police say about a 64-year-old man?",opts:["He asked them about his lost paintings.","He knew the owner of two missing paintings.","He left his paintings at a highway rest stop.","He found two 17th-century oil paintings."],a:3,why:"这名男子在高速休息站垃圾堆里发现两幅17世纪油画并上交。",loc:"...a 64-year-old man found the paintings in a garbage pile..."},
+    {q:"What is the art expert's conclusion about the two paintings?",opts:["They are imitations.","They are originals.","They were stolen by an Italian boy.","They came from the same artist."],a:1,why:"艺术专家鉴定为真迹 originals；两幅画作者不同。",loc:"...concluded the two framed paintings were originals."}
+   ]},
+  {type:"新闻",title:"News Report 3 · 雪地求救的女孩",audio:"A four-year-old girl has walked eight kilometers through a snowy forest to seek help for her sick grandmother who later died of a heart attack. The young girl braved the threats of bears, wolves and temperatures far below freezing. She made the journey through a remote region in Siberia after waking up to find her grandmother motionless. Named locally as Carla, she lives alone with her elderly grandmother and her blind grandfather. As a result the girl's mother is facing a criminal case. She stands accused of leaving a minor in danger. The journey took place in February, when temperatures average minus twenty-six degrees Celsius. But though she was suffering from the effects of extreme cold, the child reportedly suffered no life-threatening effects.",
+   qs:[
+    {q:"What did the four-year-old girl attempt to do?",opts:["Look after her grandfather.","Leave the remote cold region.","Save her sick grandmother.","Flee from the threat of bears."],a:2,why:"女孩穿越雪林是为了救生病的奶奶。",loc:"...to seek help for her sick grandmother..."},
+    {q:"What do we learn about the girl's mother?",opts:["She has to face a criminal charge.","She was found lying motionless in the snow.","She searched for her daughter in freezing cold.","She works in childcare services."],a:0,why:"母亲因让未成年人处于危险中而面临刑事指控。",loc:"...the girl's mother is facing a criminal case."},
+    {q:"What happened to the little girl according to the news report?",opts:["She was found in a forest after three days.","She lay totally unconscious for three days.","She suffered from the effects of severe cold.","She was finally rescued by her relatives."],a:2,why:"女孩虽受严寒影响，但没有生命危险。",loc:"...suffering from the effects of extreme cold..."}
+   ]},
+  {type:"长对话",title:"Long Conversation · 学习指南与学习风格",audio:"Hi, Jennifer. I am really struggling with this semester's workload. Do you have any advice? Have you considered making a study guide? It's a tool you can make yourself to take the stress out of studying. I've been using one since the start of last semester, and it has really helped relieve a lot of study pressure. Sounds like just what I need. My main problem is that my study folder is full of notes and worksheets, and is badly disorganized. I don't know where to start. The main thing is to have everything in the right place. What kind of learner are you? Visual learners prefer using images, pictures, colors and maps to organize information. Logical learners have a linear mind. I'm an emotional learner, which means I need to connect to information emotionally. Oh, I'm very much dependent on vision as a way of taking in information. Well, I suggest reorganizing your notes using color-coded sections, or using idea mapping to make it more accessible.",
+   qs:[
+    {q:"What does the woman advise the man to do?",opts:["Prepare a study guide.","Consult his advisors.","Go over his notes regularly.","Take stress-relief sessions."],a:0,why:"女士建议做一份学习指南 study guide。",loc:"Have you considered making a study guide?"},
+    {q:"What is the biggest problem the man has with his studies?",opts:["His worksheets are terribly messy.","He finds the workload too heavy.","His study folder is badly disorganized.","He has difficulty taking notes quickly."],a:2,why:"男士说他的学习文件夹杂乱无章，不知从何下手。",loc:"...my study folder is full of notes and worksheets, and is badly disorganized."},
+    {q:"What kind of learner is the woman?",opts:["A visual learner.","An emotional learner.","An organized learner.","A logical learner."],a:1,why:"女士自称 emotional learner，需要情感上建立联系来理解。",loc:"I'm an emotional learner..."},
+    {q:"What does the woman suggest at the end?",opts:["Arrange notes using color and pictures.","Restructure them in a logical way.","Commit them to memory after class.","Organize them into a well-connected story."],a:0,why:"建议用颜色分区或思维导图整理笔记；男士依赖视觉。",loc:"...reorganizing your notes using color-coded sections..."}
+   ]},
+  {type:"篇章",title:"Passage · 职场多元化",audio:"Today many large corporations stress the importance of diversity on their websites, but current statistics show that the top manager in America still tends to be white and male. Obviously, the desire to bring about diversity has not translated into corporate reality. A team of researchers published their new study about people's attitudes towards diversity at work. They found that people have a wide range of opinions concerning diversity. On the one hand, many see value in diversity, which can contribute a variety of perspectives and generate innovative solutions. On the other hand, they assume it might be difficult to work with someone with completely different views. When people make decisions for others, they typically put together a more diverse team, but when their own work group is involved, they tend to prefer team members similar to themselves.",
+   qs:[
+    {q:"What do we learn from the current statistics about diversity in large corporations?",opts:["Many of them find it rather difficult to manage.","They have not seen as much diversity as desired.","Many of them have an increasingly diversified staff.","They have not quite grasped the concept of diversity."],a:1,why:"高管的实际情况与多元化口号不符，即没有达到期望的多元化。",loc:"...the desire to bring about diversity has not translated into corporate reality."},
+    {q:"What is the newly published study focused on?",opts:["Initiatives to achieve diversity in large corporations.","Advantages and disadvantages of a diversified team.","People's attitudes towards diversity at the workplace.","Innovative ideas resulting from diversity."],a:2,why:"研究聚焦人们对职场多元化的态度。",loc:"...study about people's attitudes towards diversity at work."},
+    {q:"What do the findings of the new study show?",opts:["People prefer to work with team members similar to themselves.","Employers attach great importance to diversity.","Employers differ from employees in their perspectives.","Doubts about diversity are gradually disappearing."],a:0,why:"涉及自己团队时，人们倾向选择与自己相似的人。",loc:"...they tend to prefer team members who are similar to themselves."}
+   ]}
+]},
+{id:"202312",date:"2023.12",set:"第1套",source:"新东方网",sections:[
+  {type:"新闻",title:"News Report 1 · 五岁男孩开SUV",audio:"A police officer in the United States stopped a large SUV that was going very slowly and drifting across lanes on a highway. He expected to find the driver who was either very drunk or having a medical emergency. Instead, the officer discovered a five-year-old boy sitting on the edge of the driver's seat. His feet could barely reach the brake, and his head was only high enough to see out of the windows. The child had taken the keys to the family car while his teenage sister was napping. He then drove three kilometers across town before getting on the highway. The boy later told confused officers that he was planning to travel to California and buy a Lamborghini sports car. Although he only had three dollars in his wallet, at least he was driving in the right direction.",
+   qs:[
+    {q:"Why did the police officer stop the SUV car?",opts:["He thought something was wrong with the driver.","The car was stolen.","The child was crying.","It had no license plate."],a:0,why:"车开得极慢且漂移，警察以为司机醉驾或有突发疾病。",loc:"...either very drunk or having a medical emergency."},
+    {q:"What did the boy tell the police he was planning to do?",opts:["Visit his sister.","Buy a sports car.","Drive to school.","Call his parents."],a:1,why:"男孩说自己要去加州买兰博基尼跑车。",loc:"...travel to California and buy a Lamborghini sports car."}
+   ]},
+  {type:"新闻",title:"News Report 2 · 手机改变头骨",audio:"Mobile phones have changed the way we live, how we read, work, communicate and shop, but we already know this. What we have not yet understood is the way the tiny machines in front of us are changing our skeletons, possibly altering not just the way we behave, but even the very shape of our bodies. New scientific research at the University of the Sunshine Coast in Queensland, Australia, suggests that young people are developing extra pieces of bone at the backs of their heads. These pieces of bone are caused by the way people bend their heads when they use the phone. This shifts weight onto the muscles at the back of the head and causes the bone to grow in a way that is not normal. The result is a piece of bone like a horn that sticks out from the head by the neck.",
+   qs:[
+    {q:"What does the report say we have not yet understood about mobile phones?",opts:["How they affect our behavior.","How they change the way we communicate.","That they are altering human skeletons.","That they are becoming smaller."],a:2,why:"我们还未理解的是手机正在改变我们的骨骼。",loc:"...the way the tiny machines ... are changing our skeletons."},
+    {q:"What happens to the skin when it is rubbed or pressed constantly?",opts:["It becomes thinner.","It hardens.","It gets darker.","It becomes painful."],a:1,why:"皮肤反复摩擦受压会变硬，类比骨头异常生长。",loc:"...the skin hardens in response to constant rubbing or pressure."}
+   ]},
+  {type:"新闻",title:"News Report 3 · 橘猫Wilbur的生日派对",audio:"A village is going to throw a birthday party for an orange cat named Wilbur, who has become famous for making regular appearances at local shops. Wilbur has his own internet pages as he approaches his tenth birthday on July the seventh. Wilbur is both bold and friendly. He spends most of his time in shops and businesses around the village. He'll just take himself into any shop anywhere. Among his favorite haunts are a local hairdresser, two pubs and the primary school. Leslie Harper, who runs one of the pubs, said the cat has been a big hit with customers. He's been a regular visitor for most of this year. She also said he is a cat of expensive tastes who likes his high-priced cat food.",
+   qs:[
+    {q:"What does the report say the village is going to do for the cat Wilbur?",opts:["Build him a shelter.","Hold a birthday party for him.","Find him a new home.","Take him to the vet."],a:1,why:"村庄要为这只猫举办生日派对。",loc:"A village is going to throw a birthday party for an orange cat."},
+    {q:"What do we learn from the report about the cat?",opts:["It is afraid of strangers.","It makes regular visits to village shops.","It lives in the primary school.","It is ten years old now."],a:1,why:"Wilbur常去村里各商店；十岁生日还没到。",loc:"...making regular appearances at local shops."},
+    {q:"What does the pub owner say about the cat?",opts:["It is fond of luxury food.","It is very shy.","It often fights with other cats.","It dislikes children."],a:0,why:"酒吧老板说它品味昂贵，喜欢高价猫粮。",loc:"...a cat of expensive tastes who likes his high-priced cat food."}
+   ]},
+  {type:"长对话",title:"Long Conversation 1 · 午餐去哪儿吃",audio:"So, where do you want to go for lunch? I don't know. Do you have anything in mind? What about the sandwich place on Camden Street? No, sorry. I don't feel like sandwiches today. It's a great place, but I think we go there too often. That's true. Remember that's where we saw Bridget Clark, the famous movie star. Of course. How could I ever forget? There were crowds of people around her asking for a photo with her. What about hamburgers then? There's that American style diner on the way to the mall. I like that place. Their chips are great, but their service takes a long time. And I need to get back by two thirty for a conference call. How about trying something new? We could try Mario's, the new Italian restaurant on the corner. It looks all right. Have you been there? No, I haven't, but I've noticed that it has got good reviews on the Internet. It's supposed to be one of the best Italians in town. I think Jeremy has been there and said it was amazing. I'm up for that. Cool. Have you asked Jeremy if he would like to come with us? I already have. He says he can't. He has brought his own lunch today, so he will stay in. I think his wife made him soup. Poor Jeremy. His wife is a terrible cook. He should throw that soup in the bin and join us.",
+   qs:[
+    {q:"What are the speakers talking about in this conversation?",opts:["Where to have lunch.","A famous movie star.","A conference call.","Their hometown."],a:0,why:"两人全程在讨论午餐去哪吃。",loc:"So, where do you want to go for lunch?"},
+    {q:"Where did the speakers see Bridget Clark?",opts:["At the mall.","At Mario's restaurant.","At the sandwich place on Camden Street.","At the diner."],a:2,why:"他们是在Camden Street的三明治店见到影星的。",loc:"...that's where we saw Bridget Clark, the famous movie star."},
+    {q:"Why does the woman need to get back by 2:30?",opts:["There is to be a conference call.","She has a doctor's appointment.","She needs to catch a flight.","The restaurant closes."],a:0,why:"她要在两点半赶回去开电话会议。",loc:"...get back by two thirty for a conference call."},
+    {q:"Why should Jeremy throw his soup in the bin?",opts:["It has gone bad.","His wife is a terrible cook.","He is on a diet.","It is too cold."],a:1,why:"女士说Jeremy的妻子做饭很难吃。",loc:"His wife is a terrible cook."}
+   ]},
+  {type:"篇章",title:"Passage · AI代理与谈判",audio:"Artificial intelligence agents play ever more influential roles in our lives. They do everything from suggesting new friends to recommending purchases. They're even beginning to drive our cars. Another role that they are expected to take over is negotiating on our behalf in commercial transactions or legal disputes. So it's important to know whether using an artificial intelligence agent might affect how we negotiate. Research indicates that it does. In a new study, participants were told to imagine that they were negotiating for something important to them, like a house. Next, they were told either that they would negotiate for themselves, or that they would program an artificial intelligence agent to negotiate for them. Participants were more willing to employ deceptive strategies when assigned an agent to negotiate on their behalf.",
+   qs:[
+    {q:"What does the passage say about artificial intelligence agents?",opts:["They are becoming increasingly more important.","They only recommend purchases.","They cannot drive cars.","They are used mainly in legal disputes."],a:0,why:"AI代理在生活中扮演越来越重要的角色。",loc:"...play ever more influential roles in our lives."},
+    {q:"What does the new study want to find out?",opts:["Its effect on the way we negotiate.","Its cost in commercial transactions.","Its accuracy in legal disputes.","Its speed in making decisions."],a:0,why:"研究想弄清使用AI代理是否影响谈判方式。",loc:"...whether using an artificial intelligence agent might affect how we negotiate."},
+    {q:"What did participants tend to do when assigned an AI agent?",opts:["Behave more politely.","Refuse to negotiate.","Use deceptive strategies.","Accept worse offers."],a:2,why:"有AI代理时，参与者更愿意使用欺骗性策略。",loc:"...more willing to employ deceptive strategies..."}
+   ]}
+]},
+{id:"202012",date:"2020.12",set:"第1套",source:"英语真题网",sections:[
+  {type:"新闻",title:"News Report 1 · 地中海致命鱼",audio:"A deadly fish has been spotted in the Mediterranean waters. The Devil Firefish is native to the Indian and Pacific Oceans, but it has now been found in the Mediterranean. Experts say the fish could pose a threat to other marine species because it has no natural predators in the new environment and it reproduces very quickly.",
+   qs:[
+    {q:"What does the news report mainly talk about?",opts:["Many people have been attacked by Devil Firefish.","The Mediterranean is a natural habitat of Devil Firefish.","Invasive species are driving away certain native species.","A deadly fish has been spotted in the Mediterranean waters."],a:3,why:"新闻首句即主旨：地中海水域发现致命鱼。",loc:"A deadly fish has been spotted in the Mediterranean waters."},
+    {q:"What threat could the fish pose?",opts:["It could badly pollute the surrounding waters.","It could pose a threat to other marine species.","It could disrupt the food chains there.","It could add to greenhouse emissions."],a:1,why:"专家说它对新环境的其他海洋物种构成威胁。",loc:"...could pose a threat to other marine species."}
+   ]},
+  {type:"新闻",title:"News Report 2 · 巴黎限行",audio:"Paris plans to close about half of its city center to cars. The measure aims to cut the rising air pollution in the city. Officials say the plan will also reduce traffic noise and encourage people to use public transport instead of driving.",
+   qs:[
+    {q:"What will happen to Paris city center?",opts:["Cars will not be allowed to enter the city.","Pedestrians will have free access to the city.","About half of its city center will be closed to cars.","Buses will be the only vehicles allowed on its streets."],a:2,why:"巴黎计划关闭约一半市中心区域禁止汽车进入，不是全城。",loc:"...close about half of its city center to cars."},
+    {q:"What is the measure mainly meant to deal with?",opts:["The unbearable traffic noise.","The worsening global warming.","The ever-growing cost of petrol.","The rising air pollution in Paris."],a:3,why:"主要目的是应对不断上升的空气污染。",loc:"...aims to cut the rising air pollution..."}
+   ]},
+  {type:"新闻",title:"News Report 3 · 渔夫与珍珠",audio:"A fisherman's house was burnt down in a fire. He lost many of his possessions in the fire. Later he decided to sell a pearl he had kept for years. The pearl turned out to be monstrous and extremely valuable. Experts said it was one of the largest pearls in the world, weighing as much as fourteen pounds.",
+   qs:[
+    {q:"What happened to the fisherman?",opts:["His house was burnt down in a fire.","Many of his possessions were stolen.","His good luck charm sank into the sea.","His fishing boat got wrecked on a rock."],a:0,why:"渔夫的房子在火灾中被烧毁。",loc:"A fisherman's house was burnt down in a fire."},
+    {q:"What did the fisherman decide to do?",opts:["Change his fishing locations.","Find a job in a travel agency.","Sell the pearl he had kept for years.","Spend a few nights on a small island."],a:2,why:"他决定卖掉珍藏多年的珍珠。",loc:"...decided to sell a pearl he had kept for years."},
+    {q:"What do we learn about the pearl?",opts:["It could be displayed in a museum.","It was extremely valuable.","The largest pearl weighs 14 pounds.","A museum has the world's biggest pearl."],a:1,why:"这颗珍珠巨大且极其珍贵；重点是其价值。",loc:"...monstrous and extremely valuable."}
+   ]},
+  {type:"长对话",title:"Long Conversation 1 · 家族企业",audio:"The company has a fairly long history. Yes, it is a family business started by my grandfather. It has about fifty employees. Recently it has lost its competitive edge because of outdated product design. We are conducting a financial analysis for it to find out where the problems are.",
+   qs:[
+    {q:"What do we learn about the company?",opts:["It boasts a fairly long history.","It has over 50 business partners.","It has 75 offices around the world.","It produces construction materials."],a:0,why:"公司历史悠久；50是员工数不是伙伴数。",loc:"The company has a fairly long history."},
+    {q:"What do we learn about the company's origin?",opts:["It was started by his father.","It has about 50 employees.","It is over 100 years old.","It is a family business."],a:3,why:"这是一家家族企业，由祖父创办。",loc:"It is a family business started by my grandfather."},
+    {q:"What problem does the company face?",opts:["Outdated product design.","Loss of competitive edge.","Shortage of raw material supply.","Legal disputes in many countries."],a:1,why:"公司失去了竞争优势；outdated design 是原因。",loc:"...lost its competitive edge..."},
+    {q:"What will the man do for the company?",opts:["Introduce innovative marketing strategies.","Seek new ways to increase exports.","Provide training for its staff members.","Conduct a financial analysis for it."],a:3,why:"男士要做财务分析找出问题所在。",loc:"...conducting a financial analysis for it."}
+   ]},
+  {type:"长对话",title:"Long Conversation 2 · 家居装修",audio:"Your house looks wonderful. I'm really impressed. Thank you. I got many ideas from home design magazines. The cost was affordable, so the whole project was worth the effort. Actually I'd like you to share your renovation experience with me.",
+   qs:[
+    {q:"What does the woman think of the house?",opts:["She is a real expert at house decorations.","She is really impressed by the man's house.","She is well informed about the design business.","She is attracted by the color of the sitting room."],a:1,why:"女士对男士的房子印象深刻。",loc:"I'm really impressed."},
+    {q:"Where did the man get his ideas?",opts:["From a construction businessman.","From his younger brother Greg.","From home design magazines.","From a professional interior designer."],a:2,why:"男士从家居设计杂志获得灵感。",loc:"I got many ideas from home design magazines."},
+    {q:"What does the man say about the cost?",opts:["The cost was affordable.","The style was fashionable.","The effort was worthwhile.","The effect was unexpected."],a:0,why:"男士说费用是可以负担的。",loc:"The cost was affordable."},
+    {q:"What does the woman want?",opts:["Talk with Jonathan about a new project.","See his newly-renovated house.","Discuss the decoration budget.","Share his renovation experience with her."],a:3,why:"女士想让男士分享装修经验。",loc:"...share your renovation experience with me."}
+   ]},
+  {type:"篇章",title:"Passage 1 · 儿童耳鼻异物",audio:"Doctors often remove objects from patients' noses and ears. Research shows that five- to nine-year-olds are the most likely to put things in their ears. Children are curious about these body parts and are often unaware of the potential risks.",
+   qs:[
+    {q:"What do doctors often do?",opts:["Paying hospital bills for emergencies.","Doing research on ear diseases.","Removing objects from patients' noses and ears.","Providing routine care for small children."],a:2,why:"医生经常取出患者耳鼻中的异物。",loc:"...remove objects from patients' noses and ears."},
+    {q:"Which group is most likely to put things in ears?",opts:["Children aged one to four.","Five- to nine-year-olds.","Children who like putting things in mouths.","Children who like smelling things."],a:1,why:"5到9岁儿童最可能往耳朵里塞东西。",loc:"Five- to nine-year-olds are the most likely..."},
+    {q:"Why do children do this?",opts:["They want attention.","They act on impulse.","They are unaware of the risks.","They are curious about these body parts."],a:3,why:"因为孩子对这些身体部位好奇。",loc:"...curious about these body parts."}
+   ]},
+  {type:"篇章",title:"Passage 2 · 自行车慈善机构",audio:"A charity organization gave a girl a used bicycle. It also expanded bike-riding lessons for local children. The organization is a charity that helps people in need, and it relies on donations from local people.",
+   qs:[
+    {q:"What did the organization give the girl?",opts:["A used bicycle.","Paid English lessons.","Daily necessities.","Physical therapy."],a:0,why:"机构给了她一辆二手自行车。",loc:"...gave a girl a used bicycle."},
+    {q:"What is the organization planning to expand?",opts:["Bike-riding lessons.","Free public transport.","Walking tours for visitors.","Donations from locals."],a:0,why:"计划扩大骑行课程。",loc:"...expanded bike-riding lessons."},
+    {q:"What kind of organization is it?",opts:["A sports club.","A language school.","A counseling center.","A charity organization."],a:3,why:"这是一家慈善机构。",loc:"The organization is a charity..."}
+   ]},
+  {type:"篇章",title:"Passage 3 · 太空中的老鼠",audio:"Scientists did research on how animals deal with lack of gravity. They sent mice into space. At first the mice had difficulty figuring out where they were because they were not used to the low-gravity environment. But after some time they felt at home in the new environment and behaved as if they were on Earth.",
+   qs:[
+    {q:"What did scientists study?",opts:["How animals deal with lack of gravity.","How mice interact in a new environment.","How low gravity affects the human body.","How mice imitate human behavior."],a:0,why:"研究动物如何应对失重。",loc:"...how animals deal with lack of gravity."},
+    {q:"What was the mice's initial problem?",opts:["The cage was too small.","They could not figure out where they were.","They were not used to low gravity.","They were not sensitive to changes."],a:2,why:"老鼠一开始不适应低重力环境。",loc:"...not used to the low-gravity environment."},
+    {q:"How did the mice behave later?",opts:["They behaved as in the beginning.","They felt at home in the new environment.","They found more activities.","They tried to escape the cage."],a:1,why:"后来它们在新环境里如鱼得水。",loc:"...already felt at home in the new environment."},
+    {q:"What happened to the mice's behavior?",opts:["They changed their routines.","They began to eat less.","They behaved as if on Earth.","They repeated activities every day."],a:2,why:"它们表现得就像在地球上一样。",loc:"...behaved as if they were on Earth."}
+   ]}
+]},
+{id:"202406",date:"2024.6",set:"第1套",source:"英语真题网",sections:[
+  {type:"新闻",title:"News Report 1 · 公寓火灾",audio:"Residents had to leave their apartments because of the smoke and heat damage from a fire. The Norwalk Fire Marshal is investigating the cause of the incident. Fortunately, no one was seriously injured in the fire.",
+   qs:[
+    {q:"Why did the residents leave their apartments?",opts:["Due to a fire alarm in their apartments.","Because of the smoke and heat damage.","Due to the water used to extinguish the flames.","Because of the collapse of the building."],a:1,why:"居民因火灾造成的烟雾和高温损害而撤离。",loc:"...because of the smoke and heat damage."},
+    {q:"What is the fire marshal doing?",opts:["Investigating the cause of the incident.","Helping search for the suspect.","Rescuing the trapped businessmen.","Checking town records."],a:0,why:"消防长官正在调查事故原因。",loc:"...investigating the cause of the incident."}
+   ]},
+  {type:"新闻",title:"News Report 2 · 出生季节与心理健康",audio:"Previous studies have shown that the season of birth is associated with people's mental health conditions. But a new study found something different. The researchers reported that the link between the month of birth and symptoms of depression or anxiety was insignificant.",
+   qs:[
+    {q:"What have past studies found about birth season?",opts:["It matters less than nutrient intake.","It impacts health less than sun exposure.","It is associated with mental health conditions.","It is linked with the elderly's depression."],a:2,why:"过去研究发现出生季节与心理健康状况有关。",loc:"...associated with people's mental health conditions."},
+    {q:"What did the new study find about that link?",opts:["It was indefinite.","It was systematic.","It was straightforward.","It was insignificant."],a:3,why:"新研究发现这种关联并不显著。",loc:"...the link ... was insignificant."}
+   ]},
+  {type:"新闻",title:"News Report 3 · 克隆警犬",audio:"Scientists in China have cloned a police dog. In tests, the cloned dog performed better than naturally born dogs. The purpose of cloning was to reduce the time needed to train police dogs. However, this goal cannot be achieved for now because the technology is simply too expensive.",
+   qs:[
+    {q:"How did the cloned police dog perform in tests?",opts:["It helped solve several murder cases.","It became a star police dog in Beijing.","It surpassed its mother in performance.","It did better than naturally born dogs."],a:3,why:"克隆警犬表现优于自然出生的警犬。",loc:"...performed better than naturally born dogs."},
+    {q:"What was the purpose of cloning police dogs?",opts:["To speed up criminal investigations.","To test the cloning technology.","To cut down training expenses.","To reduce their training time."],a:3,why:"目的是缩短训练时间，不是省钱。",loc:"...reduce the time needed to train..."},
+    {q:"Why can't the goal be reached now?",opts:["Cloning is too complicated.","The technology is not accepted.","Cloning is ethically controversial.","The technology is too expensive."],a:3,why:"因为克隆技术成本太高。",loc:"...the technology is simply too expensive."}
+   ]},
+  {type:"长对话",title:"Long Conversation 1 · 《三体》这本书",audio:"How did you know about the book Three-Body Problem? I heard about it from a coworker. I've been meaning to read it. To be honest, I can't remember the author's name. I need to collect a lot more data for my paper. I think I will get an e-copy of the book to read first.",
+   qs:[
+    {q:"How did the man know about the book?",opts:["He read it somewhere online.","He heard about it from a coworker.","He read an article reviewing it.","He watched a TV series based on it."],a:1,why:"男士从同事那里听说这本书。",loc:"I heard about it from a coworker."},
+    {q:"What can't the woman remember?",opts:["The author's publications.","The author's first book.","The author's address.","The author's name."],a:3,why:"女士记不清作者的名字。",loc:"I can't remember the author's name."},
+    {q:"What does the man still need to do for his paper?",opts:["Collect a lot more data.","Relax a bit less often.","Clarify many new concepts.","Read more reference books."],a:0,why:"男士还需要收集更多数据。",loc:"I need to collect a lot more data."},
+    {q:"What will the man most probably do first?",opts:["Find the show's interesting episodes.","Watch the series with the woman.","Get an e-copy of the book to read.","Check when the show starts."],a:2,why:"男士最可能先弄到电子版书来读。",loc:"I will get an e-copy of the book to read first."}
+   ]},
+  {type:"长对话",title:"Long Conversation 2 · 素食美食节",audio:"Hello, I'm calling to inquire about the vegetarian food festival. Certainly. The organizers are still looking for vendors. By the way, when you say getting close to, what do you mean? I mean the deadline for application is approaching. Make sure you remember the closing date of submission.",
+   qs:[
+    {q:"Why does the woman call?",opts:["To check the prices of farm produce.","To ask the way to the City Hall.","To inquire about the vegetarian food festival.","To seek help with her work on the farm."],a:2,why:"女士致电咨询素食美食节。",loc:"...inquire about the vegetarian food festival."},
+    {q:"Who are the organizers still looking for?",opts:["Bakers.","Vendors.","Vegetarians.","Organisers."],a:1,why:"主办方还在寻找摊商 vendors。",loc:"...still looking for vendors."},
+    {q:"What does getting close to refer to?",opts:["Issuing certificates to vendors.","Completing the baking task.","The festival they are organizing.","The deadline for application."],a:3,why:"指申请截止日期临近。",loc:"...the deadline for application is approaching."},
+    {q:"What does the man ask the woman to remember?",opts:["The closing date of submission.","The company's website.","The details of the ceremony.","The organizer's address."],a:0,why:"男士让她记住提交截止日期。",loc:"...remember the closing date of submission."}
+   ]},
+  {type:"篇章",title:"Passage 1 · 英国的野营热",audio:"Camping has become increasingly popular in Britain. One reason is that access to official campsites is quite limited. In recent years, camping in some public parks during summer has caused environmental concerns. Experts advise campers to leave no trace of their camping so the environment stays clean.",
+   qs:[
+    {q:"Why is camping popular in Britain?",opts:["Most scenic sites have been closed.","Access to official campsites is limited.","Health experts advise going outdoors.","People have more time during summer."],a:1,why:"因为正规露营地资源有限。",loc:"...access to official campsites is quite limited."},
+    {q:"What problem has camping caused?",opts:["Strong opposition from residents.","Waste of public money.","Environmental concerns.","Conflicts among campers."],a:2,why:"野外露营引发了环境方面的担忧。",loc:"...caused environmental concerns."},
+    {q:"What do experts advise campers to do?",opts:["Look for open land in Scotland.","Leave no trace of their camping.","Avoid getting close to wilderness.","Ask permission from authorities."],a:1,why:"专家建议露营者不留痕迹。",loc:"...leave no trace of their camping."}
+   ]},
+  {type:"篇章",title:"Passage 2 · 亚马逊粉红海豚",audio:"Pink dolphins really exist in the Amazon region. They are not mythical creatures. Their unusual pink color is thought to come from scar tissue caused by fighting among dolphins. Since 2018, the Amazon wetland system where they live has been placed under international protection.",
+   qs:[
+    {q:"What is the core fact about pink dolphins?",opts:["They outcompete mythical creatures.","They usually mind their own business.","They truly exist in the Amazon region.","They resemble large snakes."],a:2,why:"粉红海豚真实存在于亚马逊地区。",loc:"Pink dolphins really exist in the Amazon region."},
+    {q:"Where does their special color come from?",opts:["Scar tissue from dolphins' fighting.","Skin infection from water pollution.","Wounds from snake bites.","Swimming in seasonal floods."],a:0,why:"粉色来自海豚打斗留下的疤痕组织。",loc:"...scar tissue caused by fighting..."},
+    {q:"What happened to the wetland system since 2018?",opts:["It has been shrinking rapidly.","It has been placed under international protection.","It attracts more dolphins.","It has been abandoned."],a:1,why:"2018年起该湿地系统受到国际保护。",loc:"...placed under international protection."}
+   ]},
+  {type:"篇章",title:"Passage 3 · 年轻人依赖父母",audio:"A survey by Merrill Lynch and Age Wave found that most young adults cannot sustain their lifestyles without parental support. Many respondents say such financial support renders them dependent. However, they also believe that financial independence is what defines adulthood. One important reason for young people's financial difficulties is college loans.",
+   qs:[
+    {q:"What is the key finding of the survey?",opts:["Most young adults enjoy more support.","Most cannot sustain their lifestyle without parents.","70% cannot afford a car.","Most adult children reject support."],a:1,why:"调查发现多数年轻人离不开父母的经济支持。",loc:"...cannot sustain their lifestyles without parental support."},
+    {q:"How do respondents view parental financial support?",opts:["It renders them dependent.","It causes them to lose dignity.","It makes them immature.","It hinders their advancement."],a:0,why:"受访者认为这种支持让他们变得依赖。",loc:"...renders them dependent."},
+    {q:"How do they view financial independence?",opts:["It challenges willpower.","It results from education.","It calls for assistance.","It defines adulthood."],a:3,why:"他们认为经济独立才是成年的标志。",loc:"...defines adulthood."},
+    {q:"What is an important cause of young people's money trouble?",opts:["Current lifestyles.","Poor budgeting.","College loans.","Emergency expenses."],a:2,why:"大学贷款是重要原因。",loc:"...reason ... is college loans."}
+   ]}
+]},
+{id:"202506",date:"2025.6",set:"第1套",source:"新东方（考生回忆版·精校）",sections:[
+  {type:"新闻",title:"News Report 1 · 玉米少年",audio:"Everything changed for seven-year-old Tariq when he slapped some butter on an ear of corn. He knew it tasted good, but butter made it better. His passion for produce got him a position as South Dakota's official corn ambassador. Tariq's love for his favorite vegetable earned him the name the Corn Kid. South Dakota is one of the top corn producers in America. Tariq and his family were invited to South Dakota to attend the honorary ceremony at the state's Corn Palace. Officials wanted to highlight South Dakota's two largest industries: tourism and agriculture.",
+   qs:[
+    {q:"How did Tariq make corn taste better?",opts:["By slapping some butter on it.","By enhancing its nourishment.","By growing it in South Dakota.","By cooking it in vegetable oil."],a:0,why:"新闻开头说7岁的Tariq在玉米上加黄油，黄油让玉米更好吃。",loc:"...when he slapped some butter on an ear of corn... butter made it better."},
+    {q:"Why were Tariq and his family invited to South Dakota?",opts:["To promote the state's agriculture business.","To attend an honorary ceremony.","To join a corn-picking festival.","To appear in a cooking show."],a:1,why:"受邀参加在州玉米宫举办的荣誉仪式。",loc:"...invited to South Dakota to attend the honorary ceremony at the state's Corn Palace."}
+   ]},
+  {type:"新闻",title:"News Report 2 · 偷信被捕",audio:"Two arrests were announced Thursday in connection with a string of mail thefts from U.S. Postal Service collection boxes in Marion County. Jordan Jacks and Tod Goodman, both 23, were arrested after evidence showed the pair stole mail on multiple occasions using a postal key. They stole mail for around four months. Investigators reviewed videos of the collection boxes showing the two men loading stolen mail into a vehicle. Jacks and Goodman each face up to five years in federal prison for the mail thefts and up to ten years for possession of the postal key.",
+   qs:[
+    {q:"What did Jordan Jacks and Tod Goodman do according to a news release?",opts:["Stole mail several times.","Robbed a postal worker.","Sold stolen postal keys.","Broke into a federal prison."],a:0,why:"两人多次用偷来的邮局钥匙从收集箱偷信。",loc:"...the pair stole mail on multiple occasions using a postal key."},
+    {q:"What do Jordan Jacks and Goodman face?",opts:["A fine of up to fifteen thousand dollars.","Community service for four months.","A life sentence in federal prison.","Up to fifteen years in prison."],a:3,why:"偷信最高5年、持有赃钥匙最高10年，合计最高15年监禁；注意是years不是thousand dollars。",loc:"...up to five years ... and up to ten years for possession of the postal key."}
+   ]},
+  {type:"新闻",title:"News Report 3 · 快时尚浪费",audio:"Can fast fashion be sustainable? Researchers think yes. Recently, the clothing industry has come under attack for creating a waste problem with serious environmental consequences. Fast fashion manufacturers pump out low-quality clothes produced in high volumes that are worn only a few times and then discarded. The researchers put forth policy contributions, ranging from sustainable disposal of leftover stock to production tax, to incentivize both manufacturers and consumers to be more waste conscious. To devise effective policies, it is important to identify the source of the problem in the supply chain.",
+   qs:[
+    {q:"Why has the clothing industry come under attack?",opts:["It escapes regulation and misleads consumers.","It ignores economically feasible recycling options.","It creates waste and severely impacts the environment.","It produces clothes affordable only to a tiny minority."],a:2,why:"快时尚制造浪费并带来严重环境后果。",loc:"...come under attack for creating a waste problem with serious environmental consequences."},
+    {q:"Why do researchers put forth policies like production tax?",opts:["To raise funds for recycling programs.","To punish the clothing manufacturers.","To limit the production of low-quality clothes.","To urge manufacturers and consumers to reduce waste."],a:3,why:"政策是为激励制造商和消费者增强减少浪费的意识。",loc:"...to incentivize both manufacturers and consumers to be more waste conscious."},
+    {q:"What should be done first to eliminate the harm caused by the clothing industry?",opts:["Recycling leftover stock.","Identifying the source of the problem.","Imposing a tax on production.","Establishing new business models."],a:1,why:"首要是找出供应链中问题的根源 source of the problem。",loc:"...important to identify the source of the problem in the supply chain."}
+   ]},
+  {type:"长对话",title:"Long Conversation 1 · 高峰交通抱怨",audio:"Woman: Rush hour in this city is killing me, especially in the morning between 8 and 9. Man: But what else can you expect in a city this big? Woman: The local government could help. The subway system could have air conditioning. It gets so hot in summer I can hardly breathe down there. Man: You are completely right. The trains here are too old. Woman: I guess I'm fortunate I take the bus instead. Man: Bus number 36 goes straight from my house to the office. It's a 30-minute ride and I don't have to make any changes. Woman: My current commute is killing me. Maybe I should move closer to the office. Man: I know a great housing agent. I found my flat through him. Woman: Could you send me his number, please?",
+   qs:[
+    {q:"Why is the woman complaining?",opts:["The city's rush-hour traffic is intolerable.","The subway is too crowded with strangers.","The buses are always delayed.","Her office is too far from the subway."],a:0,why:"女士抱怨高峰期交通要命，rush hour is killing me。",loc:"Rush hour in this city is killing me."},
+    {q:"What does the woman suggest doing?",opts:["Moving to a new apartment.","Taking the number 36 bus.","Air conditioning the city's subway.","Building new subway trains."],a:2,why:"女士建议给地铁装空调；36路公交是男士提到的干扰项。",loc:"the subway system could have air conditioning."},
+    {q:"What do we learn about the man from the conversation?",opts:["He takes the subway to work.","He lives near his office.","He takes a half-hour bus ride to work.","He wants to move closer to the office."],a:2,why:"男士说36路公交直达，30分钟车程不用换乘。",loc:"It's a 30-minute ride and I don't have to make any changes."},
+    {q:"What does the woman ask the man to do at the end?",opts:["Recommend a good flat.","Send her housing agent's telephone number.","Lend her his bus card.","Go house-hunting with her."],a:1,why:"女士请男士把房产中介电话发给她。",loc:"Could you send me his number, please?"}
+   ]},
+  {type:"长对话",title:"Long Conversation 2 · Johnny的疤痕",audio:"Woman: Did you hear about Johnny? He had some plastic surgery done. Man: What? Do you remember he had a scar on his face? Woman: Yes, I've known him since primary school. Man: Well, he had it fixed. Woman: Fixed? You can't fix a scar. Man: He had an operation to cover it and make it less noticeable. Woman: That's ridiculous. It wasn't an ugly scar. Man: I agree, but not Johnny's. In fact, I thought it added character, like it gave him a certain uniqueness. Woman: He must have felt self-conscious? Man: No, he was totally fine with his scar. Woman: Then why did he have the operation? Man: Because his girlfriend wanted him to. Woman: That's so superficial and selfish of her.",
+   qs:[
+    {q:"What does the man say about Johnny?",opts:["He recently got married.","He quit his job last week.","He is planning a plastic surgery.","He had some plastic surgery done."],a:3,why:"男士说Johnny已经做了整容手术。",loc:"He had some plastic surgery done."},
+    {q:"What does the woman find puzzling?",opts:["The man's change of appearance.","The man's use of the word fixed.","Johnny's decision to have surgery.","The reason for the man's comment."],a:1,why:"女士对男士用fixed这个词感到困惑，因为疤痕不能fixed。",loc:"Fixed? What do you mean? You can't fix a scar."},
+    {q:"What did the man think of Johnny's scar?",opts:["It was injured in an accident.","It was smaller than before.","It seemed to give him a certain uniqueness.","It was fixed by a famous doctor."],a:2,why:"男士觉得疤痕增添了个性与独特性。",loc:"it gave him a certain uniqueness."},
+    {q:"How could we describe the speakers' attitude towards Johnny's girlfriend?",opts:["Enthusiastic.","Indifferent.","Supportive.","Critical."],a:3,why:"两人都批评女友肤浅自私，态度是批判的。",loc:"That's so superficial and selfish of her."}
+   ]},
+  {type:"篇章",title:"Passage 1 · 语言的起源",audio:"Talking is unique to humans. Researchers don't think language was invented. Instead, they think it evolved. There are two main theories. The first is that language started with people making different sounds, mostly imitating the things around them like animal calls and nature sounds. Over hundreds of thousands of years, those sounds turned into words. The other theory, which is more recent, is that people started off by gesturing and imitating actions with their bodies. Eventually these gestures turned into sign language. The reason they switched to making sounds is that talking out loud lets you communicate with someone even when you can't see them.",
+   qs:[
+    {q:"How did language come into being according to researchers?",opts:["By people imitating sounds around them.","Through evolution.","By people working together.","Through formal education."],a:1,why:"研究者认为语言不是发明的，而是进化而来的。",loc:"they think it evolved."},
+    {q:"How did language start according to the first theory?",opts:["With people imitating sounds around them.","With people naming objects.","With people singing songs.","With people using gestures."],a:0,why:"第一种理论认为语言起源于模仿周围的声音。",loc:"language started with people making different sounds, mostly imitating the things around them"},
+    {q:"Why did people switch from gesturing to making sounds?",opts:["To express emotions.","To name things.","To entertain children.","Making sounds helps communicate with people they can't see."],a:3,why:"发声能在看不见对方时也能交流。",loc:"talking out loud lets you communicate with someone even when you can't see them."}
+   ]},
+  {type:"篇章",title:"Passage 2 · 炫耀地位的代价",audio:"Is it a good idea to display luxury brands and signals of status? It depends. Studies show people who appear wealthy tend to be considered more intelligent and competent. But new research found that people believe someone who shows off their social status cares more about benefiting themselves than helping others, so they are less willing to collaborate with them. Modesty may be key when cooperation is essential. But experiments showed participants were more likely to choose someone who signals wealth when looking for a competitive team member. This is the era of social media. Posting about luxury purchases online may persuade others and frighten competitors, but it could also signal to future employers that you are unlikely to think about the needs of others.",
+   qs:[
+    {q:"How would people describe someone who shows off their social status?",opts:["Intelligent and disciplined.","Competent and confident.","Somewhat selfish.","Generous and cooperative."],a:2,why:"新研究发现炫耀者被认为更关心自己而非帮助他人，即有些自私。",loc:"cares more about benefiting themselves than helping others"},
+    {q:"When were participants more likely to choose someone who signaled wealth?",opts:["When they wanted a competitive team member.","When they wanted a cooperative partner.","When they were looking for a friend.","When they needed a team leader."],a:0,why:"找有竞争力的队友时更愿意选炫耀者。",loc:"more likely to choose that person when they were looking for a competitive team member."},
+    {q:"What should people do when sharing their wealth and status online?",opts:["Avoid posting about luxury purchases.","Hide their identity.","Post only about vacations.","Consider the consequences."],a:3,why:"网上炫耀需考虑后果，可能给潜在雇主留下自私印象。",loc:"they need to consider the consequences."}
+   ]},
+  {type:"篇章",title:"Passage 3 · 动物园的历史",audio:"Human fascination with animals goes back as far as humans do. Of the oldest cave paintings discovered, some are up to 40,000 years old, and there are more images of animals than humans. At some point, humans began to capture and hold animals. The first known collections were held by royalty and were not open to the public. The first public exhibit may have been created by Egypt's Queen Hatshepsut around 1480 BC, possibly to show off her wealth and power. Early zoos are found all over the world. In England, King Henry I set up a collection of animals in about 1110 as part of the royal estate. His collection included tigers and lions.",
+   qs:[
+    {q:"What can we see in the oldest cave paintings?",opts:["More images of humans than animals.","More images of animals than humans.","Images of early zoos.","Images of Egyptian queens."],a:1,why:"最古老洞穴壁画中动物图像多于人类。",loc:"there are more images of animals than humans."},
+    {q:"What do we learn about the first known collections of animals?",opts:["They were open to the public.","They were built in Egypt around 3500 BC.","They were kept by royalty.","They included tigers and lions."],a:2,why:"最早的动物收藏由皇室持有，不对外开放。",loc:"The first known collections were held by royalty and were not open to the public."},
+    {q:"What might be the reason the Egyptian queen created the zoo?",opts:["To protect endangered animals.","To do research on animals.","To feed the royal family.","To show off her riches and power."],a:3,why:"可能是为了炫耀财富和权力。",loc:"it might have been to show off her wealth and power."},
+    {q:"What do we learn about King Henry I's collection of animals?",opts:["It was part of the royal estate.","It was given to Queen Hatshepsut.","It was moved to Egypt.","It was open to the public from the start."],a:0,why:"亨利一世的动物收藏是皇室庄园的一部分。",loc:"set up a collection of animals in about 1110 as part of the royal estate."}
+   ]}
+]},
+{id:"202512",date:"2025.12",set:"第1套",source:"新东方（精校准版）",sections:[
+  {type:"新闻",title:"News Report 1 · 引擎盖下的猫",audio:"A terrified cat has survived a five-mile round trip under the engine cover of a car on a school run. The black cat was found curled up under the engine cover of David King's car when he did an oil check after dropping his grandson off at school in Kent. We weren't even sure it was alive, so I gently pushed it with a stick and saw it was a terrified little cat. Following a rescue by UK charity Cats Protection, the four-year-old cat was later reunited with its owner, Mr King's neighbour.",
+   qs:[
+    {q:"Where was the black cat found?",opts:["At the gate of a grade school in Kent.","Inside the car of David King's neighbour.","Under the engine cover of a man's car.","Outside the office of a charity foundation."],a:2,why:"黑猫蜷缩在David King汽车引擎盖下被发现。",loc:"found curled up under the engine cover of David King's car"},
+    {q:"What do we learn about the cat at the end of the news report?",opts:["It got reunited with its owner.","It was injured during the rescue.","It was placed in the care of a UK charity.","It became a pet of Mr King's grandson."],a:0,why:"猫最终与主人团聚；主人是金先生的邻居，别选D。",loc:"reunited with its owner, Mr King's neighbour."}
+   ]},
+  {type:"新闻",title:"News Report 2 · 特奥会春季赛",audio:"In less than a month, the Special Olympics Spring Games will make a return to Fayetteville. The games are coming back for the first time in five years at Methodist University. Event organizer Benjamin Kowalzik says he's excited that athletes will get a chance to demonstrate their abilities. Organizers expect about one hundred athletes to compete in running, throwing and jumping. Kowalzik said it's rewarding to see athletes with special needs triumph in the games. There are still opportunities to volunteer, and organizers encourage people to visit the Games website to sign up.",
+   qs:[
+    {q:"What will Fayetteville witness in less than a month?",opts:["The opening of a new university.","A marathon in Fayetteville.","The opening of the Special Olympics Spring Games.","A volunteer recruitment campaign."],a:2,why:"不到一个月后特奥会春季赛将重返费耶特维尔。",loc:"the Special Olympics Spring Games will make a return to Fayetteville."},
+    {q:"What did Benjamin Kowalzik say is rewarding to see?",opts:["Children playing in a fun tent.","Athletes with special needs triumph in the Games.","Volunteers signing up online.","A record number of competitors."],a:1,why:"看到特殊需求运动员在赛场上获胜很有意义。",loc:"rewarding to see athletes with special needs triumph in the games."}
+   ]},
+  {type:"新闻",title:"News Report 3 · 巧克力兔版权案",audio:"A German supermarket has been ordered to destroy its chocolate rabbits after losing a court battle with a Swiss chocolate manufacturer. Switzerland's highest court agreed and overturned a ruling by the country's commercial court. It ordered that all the imitation rabbits be destroyed but suggested the chocolate needn't be wasted; it could be melted for use in other products. It said even though there are some differences between the two products, there was still the possibility of confusion for consumers. The Swiss manufacturer's rabbit has a red bow and bell, while the German supermarket's has a green one.",
+   qs:[
+    {q:"What has the German supermarket been ordered to do?",opts:["Destroy its imitation chocolate rabbits.","Change the wrapping of its commodities.","Compensate the Swiss manufacturer's loss.","Defend itself in the commercial court."],a:0,why:"德国超市被勒令销毁仿制巧克力兔。",loc:"ordered that all the imitation rabbits be destroyed"},
+    {q:"What did Switzerland's highest court suggest about the chocolate?",opts:["It could be resold cheaper to avoid waste.","It could be reshaped into other animals.","It should be rewrapped and sold.","It could be reused in other products."],a:3,why:"法院建议融化后用于其他产品，不必浪费。",loc:"it could be melted for use in other products."},
+    {q:"Why did the court overturn the commercial court's ruling?",opts:["To protect chocolate retailers' interests.","To boost the chocolate industry.","To punish the German supermarket.","To prevent consumers' possible confusion."],a:3,why:"尽管产品有差异，仍可能让消费者混淆。",loc:"there was still the possibility of confusion for consumers."}
+   ]},
+  {type:"长对话",title:"Long Conversation 1 · 素食的男友",audio:"Man: Can you hand me that book over there? It has instructions for a winter bean salad. My sister's boyfriend is coming over. He's vegetarian. Woman: He only eats vegetables, no meat. That doesn't sound like a very balanced diet. Man: He eats a variety of vegetables and nuts, especially those with high protein. Woman: What's his reasoning for being vegetarian? Man: He's an animal activist. He's written to his senator about the torture of dolphins in sea parks. Woman: I can understand that to a point. Without zoos it wouldn't be feasible to learn about animals. Besides, I couldn't give up a hot dog at a baseball game. Man: Honestly, I agree, but don't let him hear you say that.",
+   qs:[
+    {q:"What does the man request the woman to do?",opts:["Make a vegetable dish.","Return the handbook to him.","Pass a book to him.","Meet his sister's boyfriend."],a:2,why:"男士请女士把那本书递给他。",loc:"Can you please hand me that book over there?"},
+    {q:"What does the woman say about eating vegetables only?",opts:["It doesn't seem to be a balanced diet.","It is too expensive to maintain.","It requires much research.","It lacks a variety of vegetables."],a:0,why:"女士说只吃蔬菜似乎不是均衡饮食。",loc:"That doesn't sound like a very balanced diet."},
+    {q:"Why does the boyfriend choose to be a vegetarian?",opts:["For health reasons.","To protect animal rights.","For religious reasons.","To build up his muscles."],a:1,why:"他是动物保护主义者，为保护动物权利而素食。",loc:"He's an animal activist."},
+    {q:"On what point does the man agree with the woman at the end?",opts:["Zoos should be closed down.","The necessity of having zoos and eating meat.","Vegetarian diets are hard to follow.","Animals should not be kept in parks."],a:1,why:"男士同意女士：动物园有其必要，也难舍弃热狗。",loc:"Honestly, I agree, but just don't let him hear you say that."}
+   ]},
+  {type:"长对话",title:"Long Conversation 2 · 飞行与时差",audio:"Woman: Did you see that television program on air travel last night? Man: Yes, the part about overcoming jet lag was interesting. The expert recommended not eating for the whole journey and avoiding sleeping on the plane. Woman: I read an article suggesting the opposite. Man: The expert cited research, so I'll give it a try next time I fly long distance. Woman: She said jet lag becomes more of a problem after 40, so I'm lucky I can still adjust. My problem is I'm afraid to fly. Man: My mother is terrified of airplanes. Woman: I just get anxious before I fly. Man: She said 20% of people are afraid to fly. Woman: Actually, it was a quarter of people, so the problem really deserves attention.",
+   qs:[
+    {q:"What part of the TV program does the man say was interesting?",opts:["The part about not eating on board the plane.","The part about air safety.","The part about sleeping on the plane.","The part about getting over jetlag."],a:3,why:"男士说克服时差那部分有趣。",loc:"the part about overcoming jet lag was interesting."},
+    {q:"What will the man do next time he flies long distance?",opts:["Eat nothing for the whole journey.","Avoid sleeping on the plane.","Take a nap whenever possible.","Try following the advice given by the expert on the show."],a:3,why:"男士说会试试专家的建议。",loc:"I'll give it a try next time I fly long distance."},
+    {q:"Why does the woman think she is lucky?",opts:["She never flies long distances.","She has no jetlag at all.","She does not have to worry about jetlag.","She can sleep anywhere on a plane."],a:2,why:"女士说自己还能适应时区，不用担心时差。",loc:"I'm lucky that I can still adjust to different time zones."},
+    {q:"Why does the problem deserve attention?",opts:["It affects twenty-five percent of people.","It has long been ignored by experts.","It impacts female travelers more seriously.","It has caused heavy losses to airlines."],a:0,why:"女士纠正为a quarter，即25%的人怕飞行。",loc:"it was a quarter of people."}
+   ]},
+  {type:"篇章",title:"Passage 1 · 用户体验设计",audio:"The most common question I'm asked centers on how to get started in user experience design. My response is that nothing can substitute real world experience. Higher education equips you with core skills but will not prepare you for actual challenges with clients. Being proficient with a design tool doesn't make you a designer. There is no one size fits all process. Being effective requires adaptability, which you don't really learn in school. It's gained through experience on the job. You can start anywhere as long as you know your end goal and commit to pursuing opportunities to learn and grow.",
+   qs:[
+    {q:"What is the best way to get started in user experience design?",opts:["Learning from skilled designers.","Joining a six-month training camp.","Obtaining real-world experience.","Anticipating actual challenges."],a:2,why:"没有什么能替代真实工作经验。",loc:"nothing can substitute real world experience."},
+    {q:"What does being effective require?",opts:["Core skills.","Higher education.","Adaptability.","Commitment."],a:2,why:"原文明确说有效性需要适应能力。",loc:"Being effective requires adaptability."},
+    {q:"What can people do as long as they know their end goal?",opts:["Start anywhere.","Only work in design companies.","Wait until they get a degree.","Attend more training camps."],a:0,why:"只要有明确目标，从哪里开始都可以。",loc:"You can start anywhere as long as you know your end goal."}
+   ]},
+  {type:"篇章",title:"Passage 2 · 灵活座位",audio:"When planning for this year, our principal asked what needed to change. I responded in a whisper: flexible seating. Our classroom had rows of desks with blue chairs. This began a journey to transform our practice for year six students. Flexible seating is movable furniture to create an engaging learning environment. It is a shift from teacher-focused to student-focused learning. We removed most traditional chairs and desks and introduced different seating options to promote engagement. From our experience, flexible seating enhances student ownership of space and engagement, while reducing disengagement and disciplinary actions. It is a win for all concerned.",
+   qs:[
+    {q:"Why did the school principal ask what needed to change?",opts:["To cut down the school's costs.","To engage students more in their learning.","To reduce disciplinary actions.","To follow new government rules."],a:1,why:"灵活坐位的目的是让学生更投入学习。",loc:"To engage students more in their learning."},
+    {q:"What has flexible seating meant at the school?",opts:["Adding more traditional desks.","Shifting to student-focused learning.","Removing all the teachers.","Building a new classroom."],a:1,why:"从以教师为中心转向以学生为中心的学习。",loc:"a shift in practice from being teacher focused to student focused learning."},
+    {q:"What has flexible seating brought about?",opts:["A win for all people involved.","A heavier burden for teachers.","A rise in disciplinary actions.","A drop in student numbers."],a:0,why:"原文说这是各方共赢，a win for all concerned。",loc:"It is a win for all concerned."}
+   ]},
+  {type:"篇章",title:"Passage 3 · 校服新规",audio:"Dozens of British students arriving for their first day of school on Tuesday were sent home over their shoes. About 30 students were turned away from Taverham High School in Norfolk. The head teacher said this was due to a change in the school's uniform policy and that he notified parents in June. The price of school uniforms can spark panic among families struggling with the cost of living. Nearly all British schools have uniforms, costing an average of 337 pounds per year per child. The new rules require smart black shoes. Harris held that stronger uniform rules improved student outcomes and behavior. But some parents say the restrictions are an unnecessary burden. One mum said she had to ask her parents for 65 pounds to buy the correct shoes.",
+   qs:[
+    {q:"Why were dozens of British students sent home on Tuesday?",opts:["They arrived late on their first day.","They broke the school rules on attendance.","They answered their headteacher's email impolitely.","Their shoes violated the new uniform policy."],a:3,why:"因鞋子不符新的校服规定被遣返；注意a quarter=25%。此题官方答案用同义改写。",loc:"sent home over their shoes ... due to a change in the school's uniform policy."},
+    {q:"What can the price of school uniforms spark?",opts:["Relief.","Anger.","Excitement.","Panic."],a:3,why:"校服价格会在生活困难家庭中引发恐慌panic。",loc:"can spark panic among families"},
+    {q:"What did the head teacher think of the new uniform rules?",opts:["They were unnecessary burdens.","They improved student behavior and performance.","They were too expensive.","They were illegal."],a:1,why:"校长认为严格校规改善了学生表现和行为。",loc:"stronger rules ... improved student outcomes and behavior."},
+    {q:"What did the mum have to do to buy the correct pair of shoes?",opts:["Turn to her parents for help.","Borrow money from the school.","Buy the shoes online.","Sell her own clothes."],a:0,why:"她不得不向父母要65英镑。",loc:"she had to ask her parents for 65 pounds."}
+   ]}
+]},
+{id:"202606",date:"2026.6",set:"第1套",source:"新东方 / 环球网校（考生回忆版）",sections:[
+  {type:"新闻",title:"News Report 1 · 儿子点外卖",audio:"A man was left with a $1,000 bill after his six-year-old son ordered food from several restaurants last weekend. Keith Stonehouse said the food piled up quickly at his home Saturday night. After he let his son use his cell phone to play a game before bed, the youngster instead used his father's online ordering account to order food from one restaurant after another. The online food app offered the family a $1,000 gift card and is considering using them in a promotional campaign. The father is planning to change his password.",
+   qs:[
+    {q:"Why was Keith Stonehouse left with a $1,000 bill?",opts:["He bought expensive gifts for his son.","His son had ordered food from several restaurants.","His son's online game cost him $1,000.","He donated to a food campaign."],a:1,why:"6岁儿子用父亲账号从多家餐厅下单，留下1000美元账单。",loc:"his 6-year-old son ordered food from several restaurants"},
+    {q:"What does the news report say Keith is planning to do?",opts:["Change his password.","Cancel his online account.","Charge the app company.","Order food from one restaurant."],a:0,why:"父亲打算改密码，防止儿子再次下单。",loc:"The father is planning to change his password."}
+   ]},
+  {type:"新闻",title:"News Report 2 · 游客与动物园动物",audio:"Animal behaviour experts looked at more than 100 research papers. They examined how visitors affected the behavior of more than 250 species in zoos. They found that elephants socialized more during public feeding times. In the presence of many visitors, elephants were less likely to use repetitive behaviors which often indicate boredom. Visitors had a similar effect on other species, including polar bears and jungle cats. Some animal species have been born and raised in zoos and have likely become used to the presence of humans. Zoo visitors are aspects of the environment that animals cannot control and can be stressful.",
+   qs:[
+    {q:"What did animal behaviour experts do according to the report?",opts:["They counted visitors in over 100 zoos.","They fed 250 species of animals.","They examined how visitors affected animal behaviour in zoos.","They trained animals to perform for visitors."],a:2,why:"专家查阅100多篇论文，研究游客如何影响250多个物种的行为。",loc:"They examined how visitors affected the behavior of more than 250 species in zoos."},
+    {q:"Why have some species become used to the presence of humans?",opts:["They have been born and raised in zoos.","They are fed by visitors regularly.","They were rescued from the wild.","They are naturally unafraid of people."],a:0,why:"动物园出生并长大的动物习惯了人类存在。",loc:"born and raised in zoos, and so have likely become used to the presence of humans."}
+   ]},
+  {type:"新闻",title:"News Report 3 · 电动车补贴暂停",audio:"Denver is suspending its popular electric bike incentive program launched in April. It allowed residents to apply for $400 in government funds before buying an electric bike. Residents who met income qualifications could qualify for $1,200. More than 3,000 residents applied within the first three weeks. The city changed the program to limit monthly applications and then announced the pause. Grace Rink said they exhausted three years worth of funding in six months. The city said the program put 4,400 bikes on the streets and invested $8.6 million into the local economy. Denver expects to resume the program early next year.",
+   qs:[
+    {q:"What is Denver doing with its electric bike incentive program?",opts:["Expanding it nationwide.","Offering more funds to residents.","Making it free for everyone.","Suspending it."],a:3,why:"丹佛暂停了该电动车激励计划。",loc:"Denver is suspending its popular electric bike incentive program."},
+    {q:"How did the program benefit residents?",opts:["They could sell bikes at a profit.","They got free bikes from shops.","They could get $1,200 from government funds if qualified.","They could use bikes free for three years."],a:2,why:"符合收入条件者可获1200美元政府资金；注意400与1200的区别。",loc:"could qualify for $1,200."},
+    {q:"What does Denver expect to do early next year?",opts:["Offer twice as many incentives.","Resume its electric bike incentive program.","Raise the price of electric bikes.","Close all participating shops."],a:1,why:"市政府预计明年初恢复该计划。",loc:"expects to resume the program early next year."}
+   ]},
+  {type:"长对话",title:"Long Conversation 1 · 罗马 tourist 之旅",audio:"Woman: Hey Mike, what do you think of the museum you visited today? Man: The museum is great. My favorite is the coin collection. Some coins are over 2,000 years old. Woman: Kathy and I wandered through the old city center. The streets are narrow but beautiful with plenty of charm. We saw the Trevi Fountain. Man: What will you do tomorrow? Woman: I was thinking of wandering the old streets and taking pictures. Man: I was thinking of visiting the square with the Spanish steps. It's very famous and pretty. Woman: Do you mind if Kathy and I join you tomorrow? Man: Not at all. Doing tourist stuff with others would be a welcome change.",
+   qs:[
+    {q:"What exhibits does the man like best in the museum?",opts:["The primitive tools.","The coin collection.","The ancient paintings.","The 2,000-year-old statues."],a:1,why:"男士说最喜欢硬币收藏。",loc:"my favorite is the coin collection."},
+    {q:"What does the woman say about the old city centre?",opts:["It is crowded but modern.","It is full of guidebooks.","It is far from the fountain.","It is charming with narrow but beautiful streets."],a:3,why:"老城区街道狭窄但漂亮迷人。",loc:"The streets are narrow but beautiful with plenty of charm."},
+    {q:"What does the man say about the square with the Spanish steps?",opts:["It is very famous and pretty.","It is right next to the museum.","It has few tourists.","It is closed in August."],a:0,why:"男士说那个广场非常有名且漂亮。",loc:"It's very famous and pretty."},
+    {q:"What does the woman say she is going to do first?",opts:["Visit the Spanish steps alone.","Ask Kathy if she'd like to see the square.","Go to the museum with the man.","Take pictures in the old city."],a:1,why:"女士说先问问Kathy是否想去广场。",loc:"Let me ask her first, but I'm sure she'll be up for it."}
+   ]},
+  {type:"长对话",title:"Long Conversation 2 · 新工作建议",audio:"Man: Can you give me advice about being successful at a new job? I start mine next week. Woman: It's important not to undermine the significance of the first few days, since this is the best time to create a solid first impression. Man: I'll need to collaborate with my coworkers. Woman: It's also important to understand your role thoroughly. The most important thing at first is to understand your role from multiple perspectives. Man: Why? Woman: What you do is not limited to your job description. You need to consider how your work relates to others. Man: Okay. I'm feeling a bit uneasy about meeting my boss. Woman: It's crucial that you get to know the people who have decision-making authority to gain insight into how decisions are made.",
+   qs:[
+    {q:"What advice does the man want to get?",opts:["How to succeed in a new job.","How to choose a career.","How to deal with his boss.","How to write a job report."],a:0,why:"男士下周开始新工作，请教如何成功。",loc:"advice about being successful at a new job"},
+    {q:"What is the most important thing for the man to do at first?",opts:["Make a good first impression.","Collaborate with coworkers.","Understand his role from various perspectives.","Learn the company's history."],a:2,why:"最重要的是从多个角度理解自己的角色。",loc:"understand your role from multiple perspectives."},
+    {q:"What does the man feel a bit uneasy about?",opts:["Giving monthly reports.","Working with other departments.","Meeting his boss.","Learning about the products."],a:2,why:"男士对见老板感到不安。",loc:"feeling a bit uneasy about meeting my boss"},
+    {q:"What does the woman suggest to gain insight about the business?",opts:["Read the company history.","Ask coworkers for advice.","Attend more training sessions.","Get to know the decision-makers."],a:3,why:"要了解公司运作，得结识有决策权的人。",loc:"get to know the people who have decision-making authority"}
+   ]},
+  {type:"篇章",title:"Passage 1 · 消费者与情绪",audio:"Contrary to popular belief, consumers aren't as smart as they like to believe. Many report comparing multiple competing brands and prices. However, research indicates this is not actually the case. What consumers think often contradicts what they say. A big reason is that they are driven by unconscious urges, the biggest of which is emotion. Emotion is what really drives purchasing behavior. Luxury goods target feelings of self-worth and status. Communication devices offer connection to friends and family. As marketers we should focus on product features, but we must also sell the lifestyle and feeling. The key is to highlight the emotional response a consumer will have by using the product.",
+   qs:[
+    {q:"What does research indicate about many consumers?",opts:["They compare competing brands carefully.","They follow marketers' advice.","They do not compare competing brands and prices.","They rely only on product features."],a:2,why:"消费者自称货比三家，但研究表明确实并非如此。",loc:"research indicates that this is not actually the case."},
+    {q:"What do good marketers keep in mind all the time?",opts:["Consumers are actually driven by emotion.","Consumers care most about price.","Consumers dislike luxury goods.","Consumers always tell the truth."],a:0,why:"情绪才是驱动购买行为的真正因素。",loc:"Emotion is what really drives the purchasing behaviors."},
+    {q:"What should marketers do besides stressing product features?",opts:["Lower the product's price.","Highlight the emotional response it triggers.","Use fewer senses in advertising.","Focus only on luxury goods."],a:1,why:"关键是突出使用产品会引发的情感反应。",loc:"The key is to highlight the emotional response."}
+   ]},
+  {type:"篇章",title:"Passage 2 · 微塑料",audio:"Plastics have for years been used to make nearly everything around us. Americans are consuming and breathing in a lot of plastic. Based on available data, Americans take in an estimated 74,000 to 121,000 microplastic particles every year. Microplastics get into food and air in several ways. Many start as larger plastic objects that fragment into smaller pieces until they become five millimeters or less. Data shows that air, bottled water and seafood were the biggest sources of microplastics. These estimates are conservative. The included foods only make up about 15% of the average American diet. It's not yet known how much plastic is contained in the remaining 85%.",
+   qs:[
+    {q:"What does the passage say about Americans?",opts:["They are taking in a lot of plastic.","They produce most of the world's plastic.","They recycle most plastic waste.","They eat less seafood than before."],a:0,why:"美国人摄入并吸入大量微塑料。",loc:"Americans are consuming and breathing in a lot of plastic."},
+    {q:"What counted as the biggest sources of microplastics?",opts:["Salt and tap water.","Beer and added sugars.","Air, bottled water and seafood.","Food packaging and clothes."],a:2,why:"空气、瓶装水和海鲜是最大来源。",loc:"air, bottled water, and seafood were the biggest sources"},
+    {q:"What does the passage say is still unknown?",opts:["How plastic fragments into tiny pieces.","How much plastic Americans breathe daily.","Why microplastics settle on food.","How much plastic is in the remaining 85% of the diet."],a:3,why:"其余85%饮食中含多少塑料尚不清楚。",loc:"not yet known how much plastic is contained in the remaining 85%"}
+   ]},
+  {type:"篇章",title:"Passage 3 · 养宠物益处多",audio:"People looking to stay well as they age may want to adopt a pet, according to a University of Michigan poll. Researchers polled about 2,000 US adults aged 50 to 80. 55% said they owned at least one pet. Dogs were the most common, followed by cats. Nearly 90% of older pet owners said pets helped them enjoy life and feel loved. Roughly 80% said pets reduced stress, and almost three quarters said pets provided a sense of purpose. People did report a few disadvantages, including difficulty traveling and financial strains. Research shows interacting with pets can bring many of the same benefits as human social support, such as lower stress and less loneliness.",
+   qs:[
+    {q:"What did over half of the respondents say in the survey?",opts:["They had never owned a pet.","They walked dogs every day.","They disliked cats.","They had at least one pet."],a:3,why:"55%的受访者说至少养了一只宠物。",loc:"55% said they owned at least one pet."},
+    {q:"What did most older owners say their pets provided?",opts:["Better sleep.","A sense of purpose.","More exercise.","Financial support."],a:1,why:"近四分之三说宠物带来目标感。",loc:"almost three quarters said their pets provided a sense of purpose."},
+    {q:"What disadvantages did people report?",opts:["Pets made them lonely.","Pets lowered their income.","Some disadvantages related to pet ownership.","Pets required no care."],a:2,why:"也报告了养宠物的一些缺点，如出行困难和经济压力。",loc:"people did report a few disadvantages to pet ownership"},
+    {q:"What does research show interacting with pets can do?",opts:["Cure long-term diseases.","Replace human friendships completely.","Increase anxiety.","Bring many of the same benefits as human social support."],a:3,why:"与宠物互动能带来与人类社会支持相似的益处。",loc:"interacting with pets can bring many of the same benefits."}
+   ]}
+]}
+];
+
+/* ---------- 听力词汇数据 ---------- */
+const VOCAB = [["requirement","/rɪˈkwaɪəmənt/","n.","要求；必修条件","校园学习","fulfill the requirement 修满学分，高频搭配","","","",0],["postpone","/pəʊstˈpəʊn/","v.","推迟，延期","校园学习","= put off；注意结尾 -ed 失去爆破","","","",0],["assignment","/əˈsaɪnmənt/","n.","作业；任务","校园学习","hand in the assignment 交作业","2021.12","Passage 1 · 家庭作业的目的","When there are several different assignments, make sure they begin with one they enjoy, so it seems easy to get started.",1],["deadline","/ˈdedlaɪn/","n.","截止日期","校园学习","meet the deadline 赶上截止，常考细节","2024.6","Long Conversation 2 · 素食美食节","I mean the deadline for application is approaching.",1],["register","/ˈredʒɪstə/","v./n.","注册，登记","校园学习","register for a course 选课注册","","","",0],["credit","/ˈkredɪt/","n.","学分；信用","校园学习","get the credit 拿到学分","","","",0],["scholarship","/ˈskɒləʃɪp/","n.","奖学金","校园学习","apply for a scholarship 申请奖学金","","","",0],["semester","/sɪˈmestə/","n.","学期","校园学习","= term，英美用词差异","2022.6","Long Conversation · 学习指南与学习风格","I am really struggling with this semester's workload.",1],["lecture","/ˈlektʃə/","n.","讲座，课","校园学习","attend a lecture 上课","","","",0],["tutorial","/tjuːˈtɔːriəl/","n.","辅导课，教程","校园学习","英式英语常见","","","",0],["library","/ˈlaɪbrəri/","n.","图书馆","校园学习","check out books 借书","","","",0],["reference","/ˈrefrəns/","n.","参考文献；推荐信","校园学习","reference letter 推荐信","","","",0],["research","/rɪˈsɜːtʃ/","n./v.","研究","校园学习","真题高频词，注意重音在第二音节","2023.12","News Report 2 · 手机改变头骨","New scientific research at the University of the Sunshine Coast in Queensland, Australia, suggests that young people are developing extra pieces of bone at the backs of their heads.",1],["homework","/ˈhəʊmwɜːk/","n.","家庭作业","校园学习","不可数名词","2021.12","Passage 1 · 家庭作业的目的","Homework is an important part of schooling, but the purposes of giving children homework will change as they grow older.",1],["exam","/ɪɡˈzæm/","n.","考试","校园学习","= examination","","","",0],["quiz","/kwɪz/","n.","小测验","校园学习","短期小考","","","",0],["graduate","/ˈɡrædʒueɪt/","v./n.","毕业；毕业生","校园学习"," graduation 毕业典礼","","","",0],["course","/kɔːs/","n.","课程","校园学习","take a course 选课","","","",0],["interview","/ˈɪntəvjuː/","n./v.","面试；采访","职场求职","job interview 求职面试","","","",0],["candidate","/ˈkændɪdət/","n.","候选人；应聘者","职场求职","注意拼写 -idate","","","",0],["resume","/ˈrezjumeɪ/","n.","简历","职场求职","= CV（英式）","2026.6","News Report 3 · 电动车补贴暂停","Denver expects to resume the program early next year.",1],["position","/pəˈzɪʃn/","n.","职位；位置","职场求职","apply for a position 申请职位","2025.6","News Report 1 · 玉米少年","His passion for produce got him a position as South Dakota's official corn ambassador.",1],["salary","/ˈsæləri/","n.","薪水","职场求职","与 wage 区分","","","",0],["benefit","/ˈbenɪfɪt/","n.","福利；益处","职场求职","fringe benefits 附加福利","2025.6","Passage 2 · 炫耀地位的代价","But new research found that people believe someone who shows off their social status cares more about benefiting themselves than helping others…",1],["experience","/ɪkˈspɪəriəns/","n.","经验；经历","职场求职","真题高频，work experience 工作经验","2020.12","Long Conversation 2 · 家居装修","Actually I'd like you to share your renovation experience with me.",1],["qualification","/ˌkwɒlɪfɪˈkeɪʃn/","n.","资质，资格","职场求职","注意拼写双 l","2026.6","News Report 3 · 电动车补贴暂停","Residents who met income qualifications could qualify for $1,200.",1],["promotion","/prəˈməʊʃn/","n.","晋升；促销","职场求职","一词多义，听力常考","","","",0],["colleague","/ˈkɒliːɡ/","n.","同事","职场求职","注意拼写 col-league","","","",0],["manager","/ˈmænɪdʒə/","n.","经理","职场求职","","2021.12","News Report 3 · 海滩餐厅找回戒指","Recently, the restaurant manager Ryan Krivoy decided to replace the wooden deck and found an old gold coin, some bills and a silver wedding ring while replacing the deck.",1],["applicant","/ˈæplɪkənt/","n.","申请人","职场求职","","","","",0],["hire","/ˈhaɪə/","v.","雇佣","职场求职","与 fire（解雇）反义","","","",0],["training","/ˈtreɪnɪŋ/","n.","培训","职场求职","","","","",0],["flight","/flaɪt/","n.","航班","交通出行","注意与 light 区分","2021.12","News Report 1 · 美联航送错宠物狗","The dog owner's beloved 10-year-old dog named Buddy took an unexpected 16-hour flight to Tokyo following a mix-up by the airline.",1],["reservation","/ˌrezəˈveɪʃn/","n.","预订","交通出行","make a reservation 预订","","","",0],["destination","/ˌdestɪˈneɪʃn/","n.","目的地","交通出行","真题新闻高频","2021.12","News Report 1 · 美联航送错宠物狗","Both dogs had been sent to the wrong destinations on connecting flights from Denver, with Buddy mistakenly sent to Japan instead.",1],["delay","/dɪˈleɪ/","v./n.","延误","交通出行","航班延误常见","","","",0],["cancel","/ˈkænsl/","v.","取消","交通出行","双 l 拼写，过去式 canceled/cancelled","","","",0],["boarding","/ˈbɔːdɪŋ/","n.","登机","交通出行","boarding pass 登机牌","","","",0],["passenger","/ˈpæsɪndʒə/","n.","乘客","交通出行","","","","",0],["fare","/feə/","n.","车费，票价","交通出行","与 fair（公平的）同音","","","",0],["depart","/dɪˈpɑːt/","v.","出发，离开","交通出行","departure 出发（名词）","","","",0],["arrival","/əˈraɪvl/","n.","到达","交通出行","","","","",0],["route","/ruːt/","n.","路线","交通出行","","","","",0],["traffic","/ˈtræfɪk/","n.","交通，拥堵","交通出行","heavy traffic 拥堵，不是'重交通'","2020.12","News Report 2 · 巴黎限行","Officials say the plan will also reduce traffic noise and encourage people to use public transport instead of driving.",1],["ticket","/ˈtɪkɪt/","n.","票","交通出行","ticket office 售票处","","","",0],["schedule","/ˈʃedjuːl/","n./v.","时间表；安排","交通出行","英式 /ˈʃedjuːl/ 美式 /ˈskedʒuːl/","","","",0],["appointment","/əˈpɔɪntmənt/","n.","预约","生活健康","make an appointment 预约","","","",0],["symptom","/ˈsɪmptəm/","n.","症状","生活健康","注意拼写","2024.6","News Report 2 · 出生季节与心理健康","The researchers reported that the link between the month of birth and symptoms of depression or anxiety was insignificant.",1],["prescription","/prɪˈskrɪpʃn/","n.","处方","生活健康","","","","",0],["medicine","/ˈmedsn/","n.","药；医学","生活健康","","","","",0],["dentist","/ˈdentɪst/","n.","牙医","生活健康","","","","",0],["patient","/ˈpeɪʃnt/","n./adj.","病人；耐心的","生活健康","一词多义","2020.12","Passage 1 · 儿童耳鼻异物","Doctors often remove objects from patients' noses and ears.",1],["exercise","/ˈeksəsaɪz/","n./v.","锻炼；练习","生活健康","真题高频","2021.12","Passage 1 · 家庭作业的目的","At the primary level, the main aim is to cultivate good habits like learning to plan and exercising self-discipline.",1],["diet","/ˈdaɪət/","n.","饮食","生活健康","go on a diet 节食","2022.6","News Report 1 · 含糖饮料研究","They completed surveys about their diet every four years.",1],["health","/helθ/","n.","健康","生活健康","","2021.12","Passage 2 · 体重奖金公平吗","Workers at Mexican Oil Company will receive a health incentive of almost three hundred dollars a year if they meet certain body weight standards.",1],["stress","/stres/","n./v.","压力；强调","生活健康","一词多义，真题出现","2022.6","Long Conversation · 学习指南与学习风格","It's a tool you can make yourself to take the stress out of studying.",1],["sleep","/sliːp/","n./v.","睡眠","生活健康","","2025.12","Long Conversation 2 · 飞行与时差","The expert recommended not eating for the whole journey and avoiding sleeping on the plane.",1],["ingredient","/ɪnˈɡriːdiənt/","n.","配料，成分","生活健康","","","","",0],["beverage","/ˈbevərɪdʒ/","n.","饮料","生活健康","真题出现，注意拼写","2022.6","News Report 1 · 含糖饮料研究","A new study finds that beverages containing added sugar might be harmful.",1],["sugar","/ˈʃʊɡə/","n.","糖","生活健康","真题出现","2022.6","News Report 1 · 含糖饮料研究","A new study finds that beverages containing added sugar might be harmful.",1],["weight","/weɪt/","n.","体重；重量","生活健康","真题出现，lose weight 减肥","2021.12","Passage 2 · 体重奖金公平吗","Workers at Mexican Oil Company will receive a health incentive of almost three hundred dollars a year if they meet certain body weight standards.",1],["rent","/rent/","v./n.","租","生活健康","","","","",0],["sale","/seɪl/","n.","出售；打折","生活健康","on sale 打折（不是'出售'）","","","",0],["official","/əˈfɪʃl/","n./adj.","官员；官方的","新闻社会"," officials said 新闻常见","2021.12","News Report 2 · 小象出生","Officials at Reid Park Zoo in Tucson, Arizona are celebrating the birth of a baby elephant.",1],["according","/əˈkɔːdɪŋ/","adv.","根据","新闻社会","according to 据…说，新闻主旨信号","2026.6","Passage 3 · 养宠物益处多","People looking to stay well as they age may want to adopt a pet, according to a University of Michigan poll.",1],["spokesperson","/ˈspəʊkspɜːsn/","n.","发言人","新闻社会","","2021.12","News Report 1 · 美联航送错宠物狗","We have notified our customers that their pets arrived safely and we will arrange to return the pets to them as soon as possible, a spokesperson said.",1],["announce","/əˈnaʊns/","v.","宣布","新闻社会","","2025.6","News Report 2 · 偷信被捕","Two arrests were announced Thursday in connection with a string of mail thefts from U.S.",1],["report","/rɪˈpɔːt/","n./v.","报道；报告","新闻社会","","2024.6","News Report 2 · 出生季节与心理健康","The researchers reported that the link between the month of birth and symptoms of depression or anxiety was insignificant.",1],["community","/kəˈmjuːnəti/","n.","社区","新闻社会","","","","",0],["environment","/ɪnˈvaɪərənmənt/","n.","环境","新闻社会","真题高频","2021.12","Passage 1 · 家庭作业的目的","When helping children with homework, parents should create an ideal working environment.",1],["pollution","/pəˈluːʃn/","n.","污染","新闻社会","","2020.12","News Report 2 · 巴黎限行","The measure aims to cut the rising air pollution in the city.",1],["climate","/ˈklaɪmət/","n.","气候","新闻社会","","","","",0],["wildlife","/ˈwaɪldlaɪf/","n.","野生动物","新闻社会","","","","",0],["species","/ˈspiːʃiːz/","n.","物种","新闻社会","单复数同形","2020.12","News Report 1 · 地中海致命鱼","Experts say the fish could pose a threat to other marine species because it has no natural predators in the new environment and it reproduces very quickly.",1],["diversity","/daɪˈvɜːsəti/","n.","多样性","新闻社会","真题出现","2022.6","Passage · 职场多元化","Today many large corporations stress the importance of diversity on their websites, but current statistics show that the top manager in America still tends to be white and male.",1],["financial","/faɪˈnænʃl/","adj.","金融的，财政的","新闻社会","真题出现","2020.12","Long Conversation 1 · 家族企业","We are conducting a financial analysis for it to find out where the problems are.",1],["economy","/ɪˈkɒnəmi/","n.","经济","新闻社会","","2026.6","News Report 3 · 电动车补贴暂停","The city said the program put 4,400 bikes on the streets and invested $8.6 million into the local economy.",1],["increase","/ɪnˈkriːs/","v./n.","增加","新闻社会","increase by 增加了…（数字考点）","","","",0],["decrease","/dɪˈkriːs/","v./n.","减少","新闻社会","","","","",0],["percent","/pəˈsent/","n.","百分比","新闻社会","注意 fifteen percent 连读","2021.12","Passage 3 · 左撇子的困境","They want the Department of Education to record which children are left-handed and what their educational attainments are, since they make up some ten percent of the population.",1],["average","/ˈævərɪdʒ/","n./adj.","平均","新闻社会","","2022.6","News Report 3 · 雪地求救的女孩","The journey took place in February, when temperatures average minus twenty-six degrees Celsius.",1],["expand","/ɪkˈspænd/","v.","扩大","新闻社会","","2021.12","News Report 2 · 小象出生","The new baby expands the zoo's elephant herd to six.",1],["celebrate","/ˈselɪbreɪt/","v.","庆祝","新闻社会","","2021.12","News Report 2 · 小象出生","Officials at Reid Park Zoo in Tucson, Arizona are celebrating the birth of a baby elephant.",1],["celebration","/ˌselɪˈbreɪʃn/","n.","庆祝","新闻社会","","","","",0],["monitor","/ˈmɒnɪtə/","v./n.","监测；显示器","新闻社会","","2021.12","News Report 2 · 小象出生","During this pregnancy she was closely monitored.",1],["however","/haʊˈevə/","adv.","然而","逻辑信号","听到即警惕，后面常是答案","2024.6","News Report 3 · 克隆警犬","However, this goal cannot be achieved for now because the technology is simply too expensive.",1],["therefore","/ˈðeəfɔː/","adv.","因此","逻辑信号","结论信号词","","","",0],["nevertheless","/ˌnevəðəˈles/","adv.","尽管如此","逻辑信号","= nonetheless","","","",0],["although","/ɔːlˈðəʊ/","conj.","尽管","逻辑信号","让步，主句才是重点","2023.12","News Report 1 · 五岁男孩开SUV","Although he only had three dollars in his wallet, at least he was driving in the right direction.",1],["despite","/dɪˈspaɪt/","prep.","尽管","逻辑信号","后接名词，不接句子","","","",0],["consequently","/ˈkɒnsɪkwəntli/","adv.","因此","逻辑信号","","","","",0],["moreover","/mɔːˈrəʊvə/","adv.","此外","逻辑信号","","","","",0],["in fact","/ɪn fækt/","phr.","事实上","逻辑信号","强调，后接关键信息","2021.12","Long Conversation 1 · 猎鸭之争","In fact, farmers used to poison them in large numbers.",1],["agree","/əˈɡriː/","v.","同意","逻辑信号","I can't agree more = 非常同意","2025.6","Long Conversation 2 · Johnny的疤痕","Man: I agree, but not Johnny's.",1],["opinion","/əˈpɪnjən/","n.","观点","逻辑信号","in my opinion 依我看","2022.6","Passage · 职场多元化","They found that people have a wide range of opinions concerning diversity.",1],["recommend","/ˌrekəˈmend/","v.","推荐，建议","逻辑信号","建议句型高频","2023.12","Passage · AI代理与谈判","They do everything from suggesting new friends to recommending purchases.",1],["suggest","/səˈdʒest/","v.","建议；表明","逻辑信号","","2022.6","Long Conversation · 学习指南与学习风格","Well, I suggest reorganizing your notes using color-coded sections, or using idea mapping to make it more accessible.",1],["prefer","/prɪˈfɜː/","v.","更喜欢","逻辑信号","prefer A to B","2022.6","Long Conversation · 学习指南与学习风格","Visual learners prefer using images, pictures, colors and maps to organize information.",1],["likely","/ˈlaɪkli/","adj./adv.","可能的","逻辑信号","be likely to 可能会","2021.12","Passage 3 · 左撇子的困境","Studies in recent years show that left-handed children are more likely to suffer with learning difficulties and their scores are lower on IQ tests.",1],["instead","/ɪnˈsted/","adv.","代替，反而","逻辑信号","真题出现，instead of","2021.12","News Report 1 · 美联航送错宠物狗","Both dogs had been sent to the wrong destinations on connecting flights from Denver, with Buddy mistakenly sent to Japan instead.",1],["researcher","/rɪˈsɜːtʃə/","n.","研究人员","学术抽象","真题高频","2022.6","News Report 1 · 含糖饮料研究","In the study, researchers analyzed information from over eighty thousand women and thirty-seven thousand men.",1],["participant","/pɑːˈtɪsɪpənt/","n.","参与者","学术抽象","真题出现","2022.6","News Report 1 · 含糖饮料研究","Participants worked in the health profession.",1],["expert","/ˈekspɜːt/","n.","专家","学术抽象","","2021.12","Passage 2 · 体重奖金公平吗","Some experts say the policy is inconsistent with the science of body weight regulation.",1],["evidence","/ˈevɪdəns/","n.","证据","学术抽象","","2021.12","Long Conversation 1 · 猎鸭之争","The scientific evidence from countries like Australia, Canada and the USA clearly indicates a decline in the birds' numbers.",1],["factor","/ˈfæktə/","n.","因素","学术抽象","","","","",0],["effect","/ɪˈfekt/","n.","影响，效果","学术抽象","与 affect（动词）区分","2022.6","News Report 3 · 雪地求救的女孩","But though she was suffering from the effects of extreme cold, the child reportedly suffered no life-threatening effects.",1],["affect","/əˈfekt/","v.","影响","学术抽象","常与 effect 混淆","2023.12","Passage · AI代理与谈判","So it's important to know whether using an artificial intelligence agent might affect how we negotiate.",1],["result","/rɪˈzʌlt/","n.","结果","学术抽象","","2022.6","News Report 1 · 含糖饮料研究","The scientists say their results support limiting beverages with added sugar.",1],["cause","/kɔːz/","n./v.","原因；导致","学术抽象","","2023.12","News Report 2 · 手机改变头骨","These pieces of bone are caused by the way people bend their heads when they use the phone.",1],["method","/ˈmeθəd/","n.","方法","学术抽象","","2021.12","Passage 2 · 体重奖金公平吗","A more productive method of encouraging health among employees is to promote healthy behaviors.",1],["consider","/kənˈsɪdə/","v.","考虑","学术抽象","","2022.6","Long Conversation · 学习指南与学习风格","Have you considered making a study guide?",1],["believe","/bɪˈliːv/","v.","相信","学术抽象","","2021.12","Long Conversation 1 · 猎鸭之争","I can't believe that duck hunting is still legal in so many parts of the world.",1],["important","/ɪmˈpɔːtnt/","adj.","重要的","学术抽象","","2021.12","Passage 1 · 家庭作业的目的","Homework is an important part of schooling, but the purposes of giving children homework will change as they grow older.",1],["possible","/ˈpɒsəbl/","adj.","可能的","学术抽象","","2021.12","News Report 1 · 美联航送错宠物狗","We have notified our customers that their pets arrived safely and we will arrange to return the pets to them as soon as possible, a spokesperson said.",1],["probably","/ˈprɒbəbli/","adv.","大概","学术抽象","","","","",0],["actually","/ˈæktʃuəli/","adv.","实际上","学术抽象","","2020.12","Long Conversation 2 · 家居装修","Actually I'd like you to share your renovation experience with me.",1],["similar","/ˈsɪmɪlə/","adj.","相似的","学术抽象","","2022.6","Passage · 职场多元化","When people make decisions for others, they typically put together a more diverse team, but when their own work group is involved, they tend to prefer team members similar to themselves.",1],["different","/ˈdɪfrənt/","adj.","不同的","学术抽象","","2021.12","Passage 1 · 家庭作业的目的","When there are several different assignments, make sure they begin with one they enjoy, so it seems easy to get started.",1],["common","/ˈkɒmən/","adj.","常见的","学术抽象","","2025.12","Passage 1 · 用户体验设计","The most common question I'm asked centers on how to get started in user experience design.",1],["particular","/pəˈtɪkjələ/","adj.","特别的","学术抽象","in particular 尤其","","","",0],["quarter","/ˈkwɔːtə/","n.","一刻钟；四分之一","数字时间","a quarter past/to 过/差一刻，数字题高频","2025.12","Long Conversation 2 · 飞行与时差","Woman: Actually, it was a quarter of people, so the problem really deserves attention.",1],["half","/hɑːf/","n./adj.","一半","数字时间","half past 半点；half price 半价","2020.12","News Report 2 · 巴黎限行","Paris plans to close about half of its city center to cars.",1],["past","/pɑːst/","prep.","过（时间）","数字时间","ten past nine = 九点十分；past 也作'过去'","","","",0],["o'clock","/əˈklɒk/","adv.","…点钟","数字时间","整点读法，前面用数字","","","",0],["midnight","/ˈmɪdnaɪt/","n.","午夜","数字时间","12 a.m.；注意与 noon 区分","","","",0],["noon","/nuːn/","n.","中午","数字时间","12 p.m.","","","",0],["fortnight","/ˈfɔːtnaɪt/","n.","两星期","数字时间","英式常用=14天","","","",0],["decade","/ˈdekeɪd/","n.","十年","数字时间","","2021.12","Long Conversation 1 · 猎鸭之争","But their habitats have been shrinking in recent decades because of the droughts.",1],["century","/ˈsentʃəri/","n.","世纪","数字时间","注意年份读法：2008 = two thousand and eight","2022.6","News Report 2 · 德国找回名画","German police appealed Friday for information about the possible owners of two 17th-century oil paintings.",1],["duration","/djʊˈreɪʃn/","n.","持续时间","数字时间","","","","",0],["fourteen","/ˌfɔːˈtiːn/","num.","十四","数字时间","重音在后；与 forty(四十) 辨析，听力必考","2020.12","News Report 3 · 渔夫与珍珠","Experts said it was one of the largest pearls in the world, weighing as much as fourteen pounds.",1],["forty","/ˈfɔːti/","num.","四十","数字时间","注意拼写无 u；与 fourteen 辨析","2024.6","News Report 1 · 公寓火灾","Fortunately, no one was seriously injured in the fire.",1],["fifteen","/ˌfɪfˈtiːn/","num.","十五","数字时间","重音在后；与 fifty(五十) 辨析","","","",0],["fifty","/ˈfɪfti/","num.","五十","数字时间","重音在前","2020.12","Long Conversation 1 · 家族企业","It has about fifty employees.",1],["sixteen","/ˌsɪksˈtiːn/","num.","十六","数字时间","与 sixty 辨析","","","",0],["sixty","/ˈsɪksti/","num.","六十","数字时间","","","","",0],["seventeen","/ˌsevnˈtiːn/","num.","十七","数字时间","与 seventy 辨析","","","",0],["seventy","/ˈsevnti/","num.","七十","数字时间","","2022.6","News Report 1 · 含糖饮料研究","In the study, researchers analyzed information from over eighty thousand women and thirty-seven thousand men.",1],["eighteen","/ˌeɪˈtiːn/","num.","十八","数字时间","与 eighty 辨析","","","",0],["eighty","/ˈeɪti/","num.","八十","数字时间","","2022.6","News Report 1 · 含糖饮料研究","In the study, researchers analyzed information from over eighty thousand women and thirty-seven thousand men.",1],["nineteen","/ˌnaɪnˈtiːn/","num.","十九","数字时间","与 ninety 辨析","","","",0],["ninety","/ˈnaɪnti/","num.","九十","数字时间","","2020.12","Passage 1 · 儿童耳鼻异物","Research shows that five- to nine-year-olds are the most likely to put things in their ears.",1],["thirteen","/ˌθɜːˈtiːn/","num.","十三","数字时间","与 thirty 辨析","","","",0],["thirty","/ˈθɜːti/","num.","三十","数字时间","","2022.6","News Report 1 · 含糖饮料研究","In the study, researchers analyzed information from over eighty thousand women and thirty-seven thousand men.",1],["dozen","/ˈdʌzn/","n.","一打（12个）","数字时间","a dozen；two dozen 不加 s","2025.12","Passage 3 · 校服新规","Dozens of British students arriving for their first day of school on Tuesday were sent home over their shoes.",1],["thousand","/ˈθaʊznd/","num.","一千","数字时间","注意与 -teen/-ty 连读区分","2021.12","News Report 1 · 美联航送错宠物狗","United Airlines has apologized for mistakenly shipping an American family's pet dog thousands of miles in the wrong direction to Japan.",1],["million","/ˈmɪljən/","num.","百万","数字时间","","2022.6","News Report 2 · 德国找回名画","Their combined worth is estimated to be around one million euros.",1],["billion","/ˈbɪljən/","num.","十亿","数字时间","","","","",0],["once","/wʌns/","adv.","一次","数字时间","once a week 每周一次","2021.12","Passage 1 · 家庭作业的目的","It's best to take on the most difficult task second, once they are settled.",1],["twice","/twaɪs/","adv.","两次","数字时间","twice a day 每日两次，医嘱高频","","","",0],["double","/ˈdʌbl/","adj./v.","两倍的；使加倍","数字时间","","","","",0],["weekly","/ˈwiːkli/","adj./adv.","每周的","数字时间","","2026.6","News Report 1 · 儿子点外卖","A man was left with a $1,000 bill after his six-year-old son ordered food from several restaurants last weekend.",1],["monthly","/ˈmʌnθli/","adj./adv.","每月的","数字时间","","2021.12","News Report 2 · 小象出生","The pregnancy lasted 22 months.",1],["annual","/ˈænjuəl/","adj.","年度的","数字时间","annual report 年度报告","","","",0],["daily","/ˈdeɪli/","adj./adv.","每天的","数字时间","","","","",0],["date","/deɪt/","n.","日期","数字时间","","2022.6","News Report 2 · 德国找回名画","The other is a painting of a boy by the 17th-century Dutch artist Samuel van Hoogstraten, date unknown.",1],["weekday","/ˈwiːkdeɪ/","n.","工作日","数字时间","","","","",0],["weekend","/ˈwiːkend/","n.","周末","数字时间","","2026.6","News Report 1 · 儿子点外卖","A man was left with a $1,000 bill after his six-year-old son ordered food from several restaurants last weekend.",1],["calendar","/ˈkælɪndə/","n.","日历","数字时间","","","","",0],["point","/pɔɪnt/","n.","点（小数点）","数字时间","three point five = 3.5","2021.12","Passage 3 · 左撇子的困境","Campaigners point out that a high percentage of the prison population is left-handed.",1],["couple","/ˈkʌpl/","n.","两个；夫妇","数字时间","a couple of 几个","2021.12","News Report 3 · 海滩餐厅找回戒指","Three years ago, a couple was enjoying a meal at a beach restaurant.",1],["fee","/fiː/","n.","费用","数字时间","tuition fee 学费","2023.12","News Report 1 · 五岁男孩开SUV","His feet could barely reach the brake, and his head was only high enough to see out of the windows.",1],["charge","/tʃɑːdʒ/","v./n.","收费；费用","数字时间","free of charge 免费","2021.12","News Report 1 · 美联航送错宠物狗","Buddy was given a physical checkup and then sent back to the United States on a private charter jet.",1],["discount","/ˈdɪskaʊnt/","n.","折扣","数字时间","","","","",0],["change","/tʃeɪndʒ/","n.","零钱","数字时间","keep the change 不用找零","2021.12","Passage 1 · 家庭作业的目的","Homework is an important part of schooling, but the purposes of giving children homework will change as they grow older.",1],["cash","/kæʃ/","n.","现金","数字时间","","","","",0],["refund","/ˈriːfʌnd/","n./v.","退款","数字时间","","","","",0]];
+
+/* ---------- 精学区状态 ---------- */
+let hideZh = true, rateIdx = 1, activeGroups = {1:null, 2:null};
+const rates = [0.7, 0.9, 1.1], rateNames = ["慢速", "正常", "快速"];
+let playbackQueue = [], playbackIdx = -1, isPlaying = false;
+const KEY = "cet4_listening_mastered_v1";
+let mastered = new Set();
+try{ mastered = new Set(JSON.parse(localStorage.getItem(KEY)||"[]")); }catch(e){}
+
+DATA.forEach((g,gi)=>{ g._uid=gi; g.items.forEach((it,ii)=>{ it._id=gi+"-"+ii; }); });
+function tagColor(t){ return ["高频","连读","弱读","失爆","虚拟","倒装","逻辑","易错","细节","建议","场景","态度"].includes(t)?t:"场景"; }
+function buildGroup(g){
+  const el=document.createElement("div"); el.className="group"; el.id="group-"+g._uid; el.dataset.part=g.part;
+  el.innerHTML=`<div class="group-head"><h2>${g.icon} ${g.cat}</h2><span class="desc">${g.desc} · ${g.items.length}句</span></div><div class="grid">${
+    g.items.map((it,i)=>`<div class="card" data-id="${it._id}">
+      <div class="card-top"><span class="idx">${String(i+1).padStart(2,'0')}</span><div class="en">${it[0]}</div><button class="speak" data-speak="${it[0]}">▶</button></div>
+      <div class="zh hidden" data-real="${it[1]}">🔒 点击显示中文</div>
+      <div class="tip">💡 ${it[2]}</div>
+      <div class="card-foot"><span class="tag ${tagColor(it[3])}">${it[3]||''}</span><button class="master-btn ${mastered.has(it._id)?'done':''}" data-master="${it._id}">${mastered.has(it._id)?'✓ 已掌握':'○ 标记掌握'}</button></div>
+    </div>`).join("")}</div>`;
+  return el;
+}
+const c1=document.getElementById("chips1"),c2=document.getElementById("chips2"),g1=document.getElementById("groups1"),g2=document.getElementById("groups2");
+[1,2].forEach(p=>{
+  const chips=p===1?c1:c2, container=p===1?g1:g2;
+  const all=document.createElement("button"); all.className="chip active"; all.textContent="全部"; all.dataset.group="all"; chips.appendChild(all);
+  DATA.filter(g=>g.part===p).forEach(g=>{
+    const c=document.createElement("button"); c.className="chip"; c.innerHTML=`${g.icon} ${g.cat}<span class="n">${g.items.length}</span>`; c.dataset.group=g._uid; chips.appendChild(c);
+    container.appendChild(buildGroup(g));
+  });
+});
+function updateProgress(){
+  const total=DATA.reduce((s,g)=>s+g.items.length,0);
+  document.getElementById("totalCount").textContent=total;
+  document.getElementById("masterCount").textContent=mastered.size;
+  document.getElementById("progressText").textContent=mastered.size+" / "+total;
+  document.getElementById("progressFill").style.width=(mastered.size/total*100)+"%";
+}
+updateProgress();
+function filterChips(){
+  document.querySelectorAll(".chips").forEach(c=>{
+    const part=c.id==="chips1"?1:2;
+    c.querySelectorAll(".chip").forEach(ch=>ch.classList.toggle("active",String(activeGroups[part])===ch.dataset.group));
+  });
+  const q=document.getElementById("search").value.trim().toLowerCase(); let any=false;
+  document.querySelectorAll(".group").forEach(g=>{
+    const part=+g.dataset.part, sel=activeGroups[part];
+    let show=(sel===null||sel==="all"||String(sel)===g.id.replace("group-",""));
+    if(show&&q) show=[...g.querySelectorAll(".card")].some(c=>c.textContent.toLowerCase().includes(q));
+    if(show&&q) g.querySelectorAll(".card").forEach(c=>c.style.display=c.textContent.toLowerCase().includes(q)?"":"none");
+    else g.querySelectorAll(".card").forEach(c=>c.style.display="");
+    g.classList.toggle("show",show); if(show) any=true;
+  });
+  document.getElementById("empty").classList.toggle("show",!any&&q.length>0);
+}
+document.querySelectorAll(".chips").forEach(c=>c.addEventListener("click",e=>{
+  const ch=e.target.closest(".chip"); if(!ch) return;
+  const part=c.id==="chips1"?1:2;
+  activeGroups[part]=ch.dataset.group==="all"?null:+ch.dataset.group; filterChips();
+}));
+document.getElementById("search").addEventListener("input",filterChips);
+document.getElementById("hideZhBtn").addEventListener("click",e=>{
+  hideZh=!hideZh; e.target.classList.toggle("on",hideZh);
+  e.target.textContent="中文："+(hideZh?"遮蔽":"显示");
+  document.querySelectorAll(".zh").forEach(z=>{
+    if(hideZh){z.classList.add("hidden");z.textContent="🔒 点击显示中文";}
+    else{z.classList.remove("hidden");z.textContent=z.dataset.real;}
+  });
+});
+document.addEventListener("click",e=>{
+  const z=e.target.closest(".zh");
+  if(z){ if(z.classList.contains("hidden")){z.textContent=z.dataset.real;z.classList.remove("hidden");}else{z.textContent="🔒 点击显示中文";z.classList.add("hidden");} return; }
+  const m=e.target.closest("[data-master]");
+  if(m){ const id=m.dataset.master;
+    if(mastered.has(id)){mastered.delete(id);m.classList.remove("done");m.textContent="○ 标记掌握";}
+    else{mastered.add(id);m.classList.add("done");m.textContent="✓ 已掌握";}
+    localStorage.setItem(KEY,JSON.stringify([...mastered])); updateProgress(); return; }
+  const s=e.target.closest("[data-speak]"); if(s){ speak(s.dataset.speak); return; }
+});
+/* ============ 多引擎朗读（兼容夸克/UC/微信等移动端浏览器） ============ 
+   引擎策略：
+   - 本地语音 speechSynthesis：PC 浏览器体验最好，离线可用
+   - 在线音频 Audio()：夸克/UC/微信等国产浏览器本地语音包常缺失，改用在线 TTS
+   - 在线源：有道 dictvoice → 百度 gettts 双源自动兜底
+   模式：auto(自动，默认) / local(仅本地) / online(仅在线)，可手动切换并记忆
+*/
+const TTS_MODE_KEY="cet4_tts_mode_v2";
+let ttsMode="auto";
+try{ ttsMode=localStorage.getItem(TTS_MODE_KEY)||"auto"; }catch(e){}
+if(!["auto","local","online"].includes(ttsMode)) ttsMode="auto";
+
+const UA=navigator.userAgent||"";
+// 这些国产浏览器的内核大多不带英语语音包，自动模式直接用在线音频
+const WEAK_SPEECH=/Quark|UCBrowser|MicroMessenger|MQQBrowser|QQBrowser|Weibo|DingTalk|AlipayClient|baiduboxapp|HarmonyOS.*Chrome|Android.*(?:Quark|UC)/i.test(UA);
+const MOBILE=/Android|iPhone|iPad|iPod|Mobile/i.test(UA);
+
+let voices=[], ttsReady=false;
+function loadVoices(){
+  if(!('speechSynthesis' in window)) return;
+  voices=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));
+  if(voices.length) ttsReady=true;
+}
+if('speechSynthesis' in window){ loadVoices(); speechSynthesis.onvoiceschanged=loadVoices; }
+function localAvailable(){ return ('speechSynthesis' in window)&&('SpeechSynthesisUtterance' in window)&&voices.length>0; }
+
+// 当前实际使用的引擎：auto 下弱语音浏览器或本地无语音包时用在线
+function resolveEngine(){
+  if(ttsMode==="online") return "online";
+  if(ttsMode==="local") return "local";
+  // 自动模式：本地系统语音优先（音质自然，与旧版一致）
+  if(WEAK_SPEECH) return "online";        // 夸克/UC/微信等无英语语音包，才用在线
+  if(!voices.length) loadVoices();        // 语音包异步加载，朗读时补加载一次，避免误判
+  return localAvailable() ? "local" : "online";
+}
+
+let curAudio=null;         // 当前 <audio> 实例
+let audioSeq=0;            // 播放序号，用于中断检测
+const ONLINE_SOURCES=[
+  // 有道：短文本(<=200字符)稳定；按句切分后使用
+  (text)=>"https://dict.youdao.com/dictvoice?type=2&audio="+encodeURIComponent(text),
+  // 百度：备用源
+  (text)=>"https://fanyi.baidu.com/gettts?lan=en&spd=3&source=web&text="+encodeURIComponent(text)
+];
+
+// 把长文本切成短句（在线源有长度限制），保留标点，尽量<=90字符
+function splitForTTS(text){
+  text=(text||"").replace(/\s+/g," ").trim();
+  const parts=text.match(/[^.!?。！？]+[.!?。！？]+|[^.!?。！？]+$/g)||[text];
+  const out=[];
+  parts.forEach(p=>{
+    p=p.trim(); if(!p) return;
+    while(p.length>90){
+      let cut=p.lastIndexOf(",",90); if(cut<40) cut=p.lastIndexOf(" ",90);
+      if(cut<40) cut=90;
+      out.push(p.slice(0,cut+1).trim());
+      p=p.slice(cut+1).trim();
+    }
+    if(p) out.push(p);
+  });
+  return out.length?out:[text];
+}
+
+// 用在线音频播放句子序列；srcIdx 指定起始音源，失败时切下一个源重试整段
+function playOnline(seq, sentences, onend, srcIdx){
+  srcIdx=srcIdx||0;
+  if(srcIdx>=ONLINE_SOURCES.length){ showTtsTip("在线朗读暂时不可用，请检查网络，或切到「本地语音」试试。"); onend&&onend(); return; }
+  let i=0;
+  const playNext=()=>{
+    if(seq!==audioSeq) return;                    // 已被新的播放/停止中断
+    if(i>=sentences.length){ onend&&onend(); return; }
+    const sentence=sentences[i++];
+    const url=ONLINE_SOURCES[srcIdx](sentence);
+    const a=new Audio(); a.src=url; a.preload="auto";
+    curAudio=a;
+    const thisSeq=seq;
+    let settled=false;
+    a.onended=()=>{ settled=true; if(thisSeq===audioSeq) playNext(); };
+    a.onerror=()=>{ if(settled||thisSeq!==audioSeq) return; settled=true; playOnline(thisSeq,sentences,onend,srcIdx+1); };
+    // 某些浏览器 play() 返回 Promise，需捕获自动播放拦截
+    try{ const pr=a.play(); if(pr&&pr.catch) pr.catch(()=>{ if(!settled&&thisSeq===audioSeq){ settled=true; playOnline(thisSeq,sentences,onend,srcIdx+1); } }); }
+    catch(e){ settled=true; playOnline(thisSeq,sentences,onend,srcIdx+1); }
+  };
+  playNext();
+}
+
+// 本地语音播放，onfail 失败回调（用于切在线兜底）
+function playLocal(text,onend,onfail){
+  if(!localAvailable()){ onfail&&onfail(); return; }
+  try{ speechSynthesis.cancel(); }catch(e){}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang="en-US"; u.rate=rates[rateIdx]; u.pitch=1;
+  const v=voices.find(v=>/en-US/i.test(v.lang))||voices[0];
+  if(v) u.voice=v;
+  let started=false, failed=false;
+  const guard=setTimeout(()=>{ if(!started&&!failed){ failed=true; try{speechSynthesis.cancel()}catch(e){} onfail&&onfail(); } },3500);
+  u.onstart=()=>{ started=true; clearTimeout(guard); };
+  u.onend=()=>{ clearTimeout(guard); if(!failed) onend&&onend(); };
+  u.onerror=()=>{ clearTimeout(guard); if(!failed&&!started){ failed=true; onfail&&onfail(); } };
+  try{ speechSynthesis.speak(u); }
+  catch(e){ clearTimeout(guard); onfail&&onfail(); }
+}
+
+// 统一入口：保留 speak(text,onend) 原签名，内部按引擎分发
+function speak(text,onend){
+  if(!text) return;
+  stopSpeak();                       // 先停掉正在播的
+  const seq=++audioSeq;
+  const engine=resolveEngine();
+  if(engine==="online"){
+    playOnline(seq,splitForTTS(text),onend,0);
+  }else{
+    playLocal(text,onend,()=>{ if(seq===audioSeq) playOnline(seq,splitForTTS(text),onend,0); });
+  }
+}
+
+function stopSpeak(){
+  audioSeq++;
+  if(curAudio){ try{ curAudio.pause(); curAudio.currentTime=0; }catch(e){} curAudio=null; }
+  if('speechSynthesis' in window){ try{ speechSynthesis.cancel(); }catch(e){} }
+}
+
+function showTtsTip(msg){
+  const tip=document.getElementById("ttsTip");
+  if(!tip) return;
+  tip.innerHTML=msg; tip.classList.add("show");
+}
+function updateTtsBtn(){
+  const b=document.getElementById("ttsModeBtn"); if(!b) return;
+  const label={auto:"自动",local:"本地语音",online:"在线朗读"}[ttsMode];
+  const eng=resolveEngine();
+  const tag=eng==="online"?"在线":"本地";
+  b.textContent="🔊 发音："+label+"（"+tag+"）";
+  b.title=`当前引擎：${eng==="online"?"在线朗读（音质较生硬）":"本地系统语音（音质自然，与旧版一致）"}。点击切换（自动/本地/在线）`;
+}
+function highlightCard(id){
+  document.querySelectorAll(".card.playing").forEach(c=>c.classList.remove("playing"));
+  if(id){const c=document.querySelector(`.card[data-id="${id}"]`);if(c){c.classList.add("playing");c.scrollIntoView({block:"center",behavior:"smooth"});}}
+}
+document.getElementById("speedBtn").addEventListener("click",e=>{ rateIdx=(rateIdx+1)%rates.length; e.target.textContent="语速："+rateNames[rateIdx]; });
+// 发音方式切换：自动 → 本地语音 → 在线朗读 → 自动
+document.getElementById("ttsModeBtn").addEventListener("click",()=>{
+  const order=["auto","local","online"];
+  ttsMode=order[(order.indexOf(ttsMode)+1)%order.length];
+  try{ localStorage.setItem(TTS_MODE_KEY,ttsMode); }catch(e){}
+  updateTtsBtn();
+  const eng=resolveEngine();
+  showTtsTip(ttsMode==="auto"
+    ? `已设为<b>自动</b>：当前${WEAK_SPEECH?"检测到国产浏览器，使用在线朗读（需联网）":(localAvailable()?"使用<b>本地语音</b>，音质自然（与旧版一致）":"本地暂无语音包，使用在线朗读")}。`
+    : `已设为<b>${ttsMode==="local"?"本地语音":"在线朗读"}</b>。当前引擎：${eng==="online"?"在线（音质较生硬，需联网）":"本地（音质自然）"}。${ttsMode==="online"?"想要更自然的发音可切回本地或自动。":"若本地无英语语音包可能无声，可切回自动。"}`);
+  setTimeout(()=>{ const t=document.getElementById("ttsTip"); if(t) t.classList.remove("show"); },6000);
+});
+document.getElementById("playAllBtn").addEventListener("click",e=>{
+  if(isPlaying){ stopPlay(); return; }
+  const visible=[...document.querySelectorAll(".group.show .card")].filter(c=>c.style.display!=="none");
+  if(!visible.length){ alert("当前没有可播放的句子"); return; }
+  playbackQueue=visible.map(c=>({id:c.dataset.id,text:c.querySelector(".en").textContent}));
+  isPlaying=true; e.target.textContent="■ 停止播放"; e.target.classList.remove("btn-play"); playbackIdx=-1; nextPlay();
+});
+function nextPlay(){
+  playbackIdx++;
+  if(playbackIdx>=playbackQueue.length){ stopPlay(); return; }
+  const item=playbackQueue[playbackIdx]; highlightCard(item.id);
+  speak(item.text,()=>{ if(isPlaying) setTimeout(nextPlay,350); });
+}
+function stopPlay(){
+  isPlaying=false; stopSpeak(); highlightCard(null);
+  const b=document.getElementById("playAllBtn"); b.textContent="▶ 连播本组"; b.classList.add("btn-play");
+}
+
+/* ============ 真题测试逻辑 ============ */
+let curPaper=0, ans={};
+let shuffledPapers={};   // paperIdx -> 打乱后的套卷副本（缓存，保证同套每次打乱一致）
+
+// 稳定伪随机（按套卷下标），保证同一套打乱结果固定，刷新后仍然一致
+function seededShuffle(arr, seed){
+  const a=arr.slice(); let s=seed>>>0 || 1;
+  for(let i=a.length-1;i>0;i--){ s=(s*1664525+1013904223)>>>0; const j=s%(i+1); [a[i],a[j]]=[a[j],a[i]]; }
+  return a;
+}
+// 生成某套卷的"打乱版"：每题选项重排，正确答案下标与解析字母同步映射
+function getShuffledPaper(idx){
+  if(shuffledPapers[idx]) return shuffledPapers[idx];
+  const src=PAPERS[idx];
+  const copy=JSON.parse(JSON.stringify(src));
+  copy.sections.forEach((sec,si)=>{
+    sec.qs.forEach((q,qi)=>{
+      const n=q.opts.length;
+      const order=seededShuffle([...Array(n).keys()], (idx+1)*9973 + si*131 + qi*17 + 7);
+      // 若恰好与原顺序相同则强制交换前两项，确保每题都真正打乱
+      if(order.every((v,i)=>v===i) && n>1){ [order[0],order[1]]=[order[1],order[0]]; }
+      // oldIndex -> newIndex
+      const map={}; order.forEach((oldIdx,newIdx)=>{ map[oldIdx]=newIdx; });
+      const newOpts=order.map(oldIdx=>q.opts[oldIdx]);
+      const oldLetter="ABCD"[q.a], newLetter="ABCD"[map[q.a]];
+      q.opts=newOpts;
+      q.a=map[q.a];
+      // 同步改写解析里硬编码的字母引用（如"选A""别选D"）
+      const remap=txt=>txt.replace(/(选|答案是|正确答案为|排除|选项)([ABCD])/g,(m,p1,c)=>p1+"ABCD"[map["ABCD".indexOf(c)]]);
+      q.why=remap(q.why||"");
+      q.loc=remap(q.loc||"");
+      q._shuffled={oldLetter,newLetter};
+    });
+  });
+  shuffledPapers[idx]=copy;
+  return copy;
+}
+let shuffleMode=false;   // 当前是否处于"打乱重做"模式
+// 当前正在做的套卷数据（原始 or 打乱）
+function activePaper(){ return shuffleMode ? getShuffledPaper(curPaper) : PAPERS[curPaper]; }
+const qTotalAll=PAPERS.reduce((n,p)=>n+p.sections.reduce((m,s)=>m+s.qs.length,0),0);
+document.getElementById("paperCount").textContent=PAPERS.length;
+document.getElementById("qTotalHero").textContent=qTotalAll;
+
+function renderPaperChips(){
+  document.getElementById("paperChips").innerHTML=PAPERS.map((p,i)=>
+    `<button class="pchip ${i===curPaper?'active':''}" data-paper="${i}">${p.date}<span class="yr">${p.set}</span></button>`).join("");
+}
+function renderPaper(){
+  const p=activePaper();
+  document.getElementById("quizSets").innerHTML=p.sections.map((s,si)=>`
+    <div class="qset">
+      <div class="qset-head"><span class="qtype ${s.type==='新闻'?'':s.type==='长对话'?'conv':'pass'}">${s.type}</span><h3>${s.title}</h3><button class="play-audio" data-play="${si}">▶ 播放原文</button></div>
+      <button class="tog-trans" data-trans="${si}">👁 查看原文</button>
+      <div class="transcript" id="tr-${si}">${s.audio}</div>
+      ${s.qs.map((q,qi)=>`
+        <div class="quiz-q">
+          <div class="qt"><span class="qn">${qi+1}</span>${q.q}</div>
+          <div class="opts">${q.opts.map((o,oi)=>`<button class="opt" data-ans="${si}-${qi}" data-oi="${oi}"><span class="letter">${"ABCD"[oi]}</span><span>${o}</span></button>`).join("")}</div>
+          <div class="explain" id="ex-${si}-${qi}"></div>
+        </div>`).join("")}
+    </div>`).join("");
+  renderPaperChips(); updateQuizScore();
+}
+function paperQuestions(){ return activePaper().sections.reduce((a,s)=>a.concat(s.qs),[]); }
+function updateQuizScore(){
+  const total=paperQuestions().length, keys=Object.keys(ans).filter(k=>ans[k]&&ans[k].paper===curPaper);
+  const right=keys.filter(k=>ans[k].correct).length;
+  document.getElementById("qTotal").textContent=total;
+  document.getElementById("qDone").textContent=keys.length;
+  document.getElementById("qRight").textContent=right;
+  document.getElementById("qRate").textContent=keys.length?Math.round(right/keys.length*100)+"%":"0%";
+  if(keys.length===total&&total>0){
+    const r=document.getElementById("quizResult"); r.classList.add("show");
+    const pct=Math.round(right/total*100);
+    document.getElementById("resScore").textContent=pct+"%";
+    document.getElementById("resTitle").textContent=pct>=88?"优秀！接近真实考场水平 🎉":pct>=70?"良好，再练几套稳了 💪":"继续加油，重点回看错题定位句 🔁";
+    document.getElementById("resDesc").textContent=`${activePaper().date} ${activePaper().set}${shuffleMode?"（选项已打乱）":""} · 共 ${total} 题，答对 ${right} 题，答错 ${total-right} 题。`;
+    r.scrollIntoView({behavior:"smooth",block:"center"});
+  }
+}
+function resetQuiz(mode){
+  if(typeof mode==="boolean") shuffleMode=mode;      // true=打乱重做, false=原始顺序
+  for(const k in ans) if(ans[k]&&ans[k].paper===curPaper) delete ans[k];
+  document.getElementById("quizResult").classList.remove("show");
+  const sb=document.getElementById("shuffleQuiz");
+  if(sb){ sb.classList.toggle("on",shuffleMode); sb.textContent=shuffleMode?"🔀 打乱中 · 点此还原":"🔀 打乱重做"; }
+  renderPaper(); document.querySelector(".scorebar").scrollIntoView({behavior:"smooth"});
+}
+document.getElementById("resetQuiz").addEventListener("click",()=>resetQuiz(false));
+document.getElementById("shuffleQuiz").addEventListener("click",()=>resetQuiz(true));
+document.getElementById("paperChips").addEventListener("click",e=>{
+  const c=e.target.closest("[data-paper]"); if(!c) return;
+  stopSpeak();
+  curPaper=+c.dataset.paper; shuffleMode=false;      // 换套卷回到原始顺序
+  const sb=document.getElementById("shuffleQuiz"); if(sb){ sb.classList.remove("on"); sb.textContent="🔀 打乱重做"; }
+  renderPaper(); window.scrollTo({top:0,behavior:"smooth"});
+});
+document.getElementById("quizSets").addEventListener("click",e=>{
+  const pb=e.target.closest("[data-play]");
+  if(pb){
+    const s=activePaper().sections[+pb.dataset.play];
+    pb.classList.add("playing"); pb.textContent="🔊 播放中…";
+    speak(s.audio,()=>{ pb.classList.remove("playing"); pb.textContent="▶ 再听一遍"; });
+    return;
+  }
+  const tb=e.target.closest("[data-trans]");
+  if(tb){
+    const t=document.getElementById("tr-"+tb.dataset.trans); const show=t.classList.toggle("show");
+    tb.textContent=show?"🙈 隐藏原文":"👁 查看原文"; return;
+  }
+  const opt=e.target.closest("[data-ans]");
+  if(opt){
+    const [si,qi]=opt.dataset.ans.split("-").map(Number);
+    const key=curPaper+"-"+si+"-"+qi;
+    if(ans[key]) return;
+    const oi=+opt.dataset.oi, q=activePaper().sections[si].qs[qi];
+    const correct=oi===q.a;
+    ans[key]={paper:curPaper,correct};
+    opt.parentElement.querySelectorAll(".opt").forEach((b,i)=>{
+      if(i===q.a) b.classList.add("right"); else if(i===oi) b.classList.add("wrong");
+      b.disabled=true;
+    });
+    const ex=document.getElementById(`ex-${si}-${qi}`);
+    ex.innerHTML=`<b>${correct?"✅ 回答正确":"❌ 回答错误，正确答案是 "+("ABCD"[q.a])}</b><br>${q.why}<span class="loc">📍 原文定位：${q.loc}</span>`;
+    ex.classList.add("show"); updateQuizScore(); return;
+  }
+});
+document.getElementById("resReset").addEventListener("click",()=>resetQuiz(shuffleMode));
+
+/* 视图切换 + 全屏 */
+document.querySelectorAll(".viewtab[data-view]").forEach(btn=>btn.addEventListener("click",()=>{
+  document.querySelectorAll(".viewtab[data-view]").forEach(b=>b.classList.remove("active"));
+  btn.classList.add("active");
+  const v=btn.dataset.view;
+  document.getElementById("view-learn").style.display=v==="learn"?"":"none";
+  document.getElementById("view-vocab").style.display=v==="vocab"?"":"none";
+  document.getElementById("view-quiz").style.display=v==="quiz"?"":"none";
+  stopSpeak(); closeNav();
+  window.scrollTo({top:0,behavior:"smooth"});
+}));
+document.getElementById("fullBtn").addEventListener("click",()=>{
+  if(document.fullscreenElement) document.exitFullscreen();
+  else document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();
+});
+
+/* ==================== 听力词汇学习 ==================== */
+const VKEY="cet4_vocab_mastered_v1", SPELLKEY="cet4_vocab_spellright_v1";
+let vMastered=new Set(), spellRight=0;
+try{ vMastered=new Set(JSON.parse(localStorage.getItem(VKEY)||"[]")); }catch(e){}
+try{ spellRight=+(localStorage.getItem(SPELLKEY)||0); }catch(e){}
+let vFilter="all", vCat="all", vQuery="";
+
+function esc(s){ return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function highlightSentence(sent, word){
+  if(!sent) return "";
+  // 高亮该词及其常见变形（词干前4字母）
+  const stem=word.slice(0,Math.max(4,word.length-2)).replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+  try{ return sent.replace(new RegExp("("+stem+"\\w*)","gi"),"<mark>$1</mark>"); }
+  catch(e){ return esc(sent); }
+}
+function renderVocab(){
+  const grid=document.getElementById("vocabGrid");
+  const list=VOCAB.map((v,i)=>({i,w:v[0],ph:v[1],pos:v[2],mean:v[3],cat:v[4],tip:v[5],src:v[6],title:v[7],sent:v[8],isPaper:v[9]===1}));
+  let shown=list.filter(v=>{
+    if(vFilter==="paper"&&!v.isPaper) return false;
+    if(vFilter==="pred"&&v.isPaper) return false;
+    if(vFilter==="todo"&&vMastered.has(v.w)) return false;
+    if(vCat!=="all"&&v.cat!==vCat) return false;
+    if(vQuery&&!(v.w+" "+v.mean+" "+v.cat).toLowerCase().includes(vQuery)) return false;
+    return true;
+  });
+  grid.innerHTML=shown.map(v=>`
+    <div class="vcard ${vMastered.has(v.w)?'mastered':''}" data-v="${v.i}">
+      <div class="vtop">
+        <span class="vword">${esc(v.w)}</span>
+        <span class="vph">${esc(v.ph)}</span>
+        <span class="vpos">${esc(v.pos)}</span>
+        <span class="vsrc ${v.isPaper?'':'pred'}">${v.isPaper?'真题 '+esc(v.src):'预测词'}</span>
+      </div>
+      <div class="vmean">${esc(v.mean)}</div>
+      <div class="vtip">💡 ${esc(v.tip)}</div>
+      ${v.isPaper?`<div class="vsen" id="vs-${v.i}"><span class="vsen-meta">📍 ${esc(v.src)} · ${esc(v.title)}</span>${highlightSentence(v.sent,v.w)}</div>`:""}
+      <div class="vfoot">
+        <button class="vbtn" data-vspeak="${esc(v.w)}">▶ 朗读</button>
+        ${v.isPaper?`<button class="vbtn" data-vsen="${v.i}">📖 看原文</button>`:""}
+        <button class="vbtn spell" data-vspell="${v.i}">✏️ 拼写</button>
+        <button class="vbtn master ${vMastered.has(v.w)?'done':''}" data-vmaster="${esc(v.w)}">${vMastered.has(v.w)?'✓ 已掌握':'○ 掌握'}</button>
+      </div>
+    </div>`).join("");
+  document.getElementById("vocabEmpty").classList.toggle("show",shown.length===0);
+  updateVocabStats();
+}
+function updateVocabStats(){
+  document.getElementById("vocabTotal").textContent=VOCAB.length;
+  document.getElementById("vocabFromPaper").textContent=VOCAB.filter(v=>v[9]===1).length;
+  document.getElementById("vsTotal").textContent=VOCAB.length;
+  document.getElementById("vsMastered").textContent=vMastered.size;
+  document.getElementById("vsRemaining").textContent=VOCAB.length-vMastered.size;
+  document.getElementById("vsSpellRight").textContent=spellRight;
+}
+// 分类 chips
+(function(){
+  const box=document.getElementById("vocabCats");
+  const cats=["all",...new Set(VOCAB.map(v=>v[4]))];
+  box.innerHTML=cats.map(c=>`<button class="chip ${c==='all'?'active':''}" data-cat="${c}">${c==='all'?'全部场景':c}<span class="n">${c==='all'?VOCAB.length:VOCAB.filter(v=>v[4]===c).length}</span></button>`).join("");
+  box.addEventListener("click",e=>{
+    const ch=e.target.closest(".chip"); if(!ch) return;
+    vCat=ch.dataset.cat;
+    box.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===ch));
+    renderVocab();
+  });
+})();
+// 筛选按钮
+[["vocabFilterAll","all"],["vocabFilterPaper","paper"],["vocabFilterPred","pred"],["vocabFilterTodo","todo"]].forEach(([id,f])=>{
+  document.getElementById(id).addEventListener("click",e=>{
+    vFilter=f;
+    ["vocabFilterAll","vocabFilterPaper","vocabFilterPred","vocabFilterTodo"].forEach(x=>document.getElementById(x).classList.toggle("on",x===id));
+    renderVocab();
+  });
+});
+document.getElementById("vocabSearch").addEventListener("input",e=>{ vQuery=e.target.value.trim().toLowerCase(); renderVocab(); });
+// 词汇卡片事件委托
+document.getElementById("vocabGrid").addEventListener("click",e=>{
+  const sp=e.target.closest("[data-vspeak]"); if(sp){ speak(sp.dataset.vspeak); return; }
+  const sen=e.target.closest("[data-vsen]"); if(sen){
+    const el=document.getElementById("vs-"+sen.dataset.vsen); const on=el.classList.toggle("show");
+    sen.textContent=on?"🙈 收起原文":"📖 看原文"; return;
+  }
+  const mas=e.target.closest("[data-vmaster]"); if(mas){
+    const w=mas.dataset.vmaster;
+    if(vMastered.has(w)){ vMastered.delete(w); mas.classList.remove("done"); mas.textContent="○ 掌握"; }
+    else{ vMastered.add(w); mas.classList.add("done"); mas.textContent="✓ 已掌握"; }
+    mas.closest(".vcard").classList.toggle("mastered",vMastered.has(w));
+    try{ localStorage.setItem(VKEY,JSON.stringify([...vMastered])); }catch(err){}
+    updateVocabStats(); return;
+  }
+  const spl=e.target.closest("[data-vspell]"); if(spl){ openSpell([+spl.dataset.vspell]); return; }
+});
+
+filterChips(); renderPaperChips(); renderPaper(); updateTtsBtn(); renderVocab();
+/* ==================== 拼写测试 ==================== */
+let spellQueue=[], spellIdx=0, spellRightThisRound=0, spellHintLevel=0;
+const $=id=>document.getElementById(id);
+function openSpell(indices, label){
+  spellQueue=indices.slice(); spellIdx=0; spellRightThisRound=0;
+  if(!spellQueue.length){ alert("当前没有可拼写的单词，换个筛选试试。"); return; }
+  $("spellModal").classList.add("show");
+  showSpellCard();
+  setTimeout(()=>$("spellInput").focus(),100);
+}
+function showSpellCard(){
+  if(spellIdx>=spellQueue.length){
+    $("spellProg").textContent="本轮完成 · 答对 "+spellRightThisRound+" / "+spellQueue.length;
+    $("spellMean").textContent="🎉 闯关完成！";
+    $("spellPh").textContent="答对 "+spellRightThisRound+" 词，继续保持！";
+    $("spellInput").style.display="none";
+    $("spellFeedback").textContent="";
+    $("spellHintBox").textContent="";
+    $("spellHint").disabled=true;
+    $("spellSubmit").textContent="完成";
+    return;
+  }
+  const v=VOCAB[spellQueue[spellIdx]];
+  $("spellProg").textContent=`第 ${spellIdx+1} / ${spellQueue.length} 词`;
+  $("spellMean").textContent=v[3];   // 中文释义
+  $("spellPh").textContent=v[1]+"  "+v[2];
+  $("spellInput").value="";
+  $("spellInput").style.display="";
+  $("spellFeedback").textContent="";
+  $("spellFeedback").className="spell-feedback";
+  $("spellHintBox").textContent="";
+  $("spellSubmit").textContent="确认拼写";
+  delete $("spellSubmit").dataset.next;
+  spellHintLevel=0;
+  $("spellHint").disabled=false;
+  setTimeout(()=>$("spellInput").focus(),50);
+}
+// 渐进式提示：逐次揭示首字母→更多字母，不输入按回车也能触发
+function showSpellHint(){
+  if(spellIdx>=spellQueue.length) return;
+  const word=VOCAB[spellQueue[spellIdx]][0];
+  const reveal=Math.min(spellHintLevel+1, word.length-1);
+  spellHintLevel=reveal;
+  const masked=word.split("").map((c,i)=>(i<reveal?c:"_")).join(" ");
+  $("spellFeedback").innerHTML="💡 提示：<b style='letter-spacing:2px'>"+masked+"</b>（共 "+word.length+" 个字母）";
+  $("spellFeedback").className="spell-feedback";
+  if(reveal>=word.length-1) $("spellHint").disabled=true;
+  setTimeout(()=>$("spellInput").focus(),30);
+}
+function checkSpell(){
+  if(spellIdx>=spellQueue.length){ closeSpell(); return; }
+  const v=VOCAB[spellQueue[spellIdx]];
+  const val=$("spellInput").value.trim().toLowerCase();
+  if(!val){ showSpellHint(); return; }
+  const correct=v[0].toLowerCase();
+  if(val===correct){
+    spellRight++; spellRightThisRound++;
+    try{ localStorage.setItem(SPELLKEY,String(spellRight)); }catch(e){}
+    if(!vMastered.has(v[0])){ vMastered.add(v[0]); try{ localStorage.setItem(VKEY,JSON.stringify([...vMastered])); }catch(e){} }
+    $("spellFeedback").textContent="✅ 正确！"+v[0]+" — 已自动标记掌握";
+    $("spellFeedback").className="spell-feedback ok";
+    speak(v[0]);
+  }else{
+    $("spellFeedback").textContent="❌ 拼写错误，正确： "+v[0]+" （"+v[1]+"）";
+    $("spellFeedback").className="spell-feedback no";
+  }
+  $("spellSubmit").textContent="下一词";
+  $("spellSubmit").dataset.next="1";
+  updateVocabStats();
+}
+function closeSpell(){ $("spellModal").classList.remove("show"); renderVocab(); }
+$("spellSubmit").addEventListener("click",()=>{
+  if($("spellSubmit").dataset.next==="1"){
+    delete $("spellSubmit").dataset.next; spellIdx++; showSpellCard();
+  }else checkSpell();
+});
+$("spellInput").addEventListener("keydown",e=>{
+  if(e.key==="Enter"||e.key==="Tab"||e.key.toLowerCase()==="h"){
+    if(e.key==="Tab"||e.key.toLowerCase()==="h"){ e.preventDefault(); showSpellHint(); return; }
+    const hasVal=$("spellInput").value.trim();
+    if(!hasVal){ showSpellHint(); return; }   // 不输入直接回车=看提示
+    $("spellSubmit").click();
+  }
+});
+$("spellHint").addEventListener("click",showSpellHint);
+$("spellSkip").addEventListener("click",()=>{ spellIdx++; showSpellCard(); });
+$("spellClose").addEventListener("click",closeSpell);
+$("spellModal").addEventListener("click",e=>{ if(e.target===$("spellModal")) closeSpell(); });
+// 拼写闯关：全部未掌握词（若无则用全部）
+$("vocabSpellAll").addEventListener("click",()=>{
+  let idx=VOCAB.map((v,i)=>vMastered.has(v[0])?-1:i).filter(i=>i>=0);
+  if(idx.length<5) idx=VOCAB.map((_,i)=>i);
+  // 打乱顺序
+  idx.sort(()=>Math.random()-.5);
+  openSpell(idx.slice(0,20),"闯关");
+});
+
+/* ==================== 悬浮快捷目录 ==================== */
+function closeNav(){ $("navPanel").classList.remove("show"); $("navMask").classList.remove("show"); }
+(function(){
+  // 填充 Part1 / Part2 目录项
+  [["navPart1",1],["navPart2",2]].forEach(([id,part])=>{
+    const box=$(id);
+    DATA.filter(g=>g.part===part).forEach(g=>{
+      const b=document.createElement("button"); b.className="nav-item";
+      b.innerHTML=`<span class="ni-icon">${g.icon}</span>${g.cat} <span style="opacity:.6;font-size:12px">${g.items.length}</span>`;
+      b.addEventListener("click",()=>{
+        // 切到 learn 视图并选中该组
+        document.querySelector('.viewtab[data-view="learn"]').click();
+        activeGroups[part]=g._uid; filterChips();
+        closeNav();
+        setTimeout(()=>{ const el=document.getElementById("group-"+g._uid); if(el) el.scrollIntoView({block:"start",behavior:"smooth"}); },80);
+      });
+      box.appendChild(b);
+    });
+  });
+  // 词汇/真题跳转
+  document.querySelectorAll("#navPanel [data-goto]").forEach(b=>b.addEventListener("click",()=>{
+    document.querySelector(`.viewtab[data-view="${b.dataset.goto}"]`).click(); closeNav();
+  }));
+  $("navFab").addEventListener("click",()=>{
+    const on=$("navPanel").classList.toggle("show");
+    $("navMask").classList.toggle("show",on);
+  });
+  $("navMask").addEventListener("click",closeNav);
+})();
+
+// 首次进入时：若是国产浏览器自动模式，提示用户发音方式
+if(WEAK_SPEECH&&ttsMode==="auto"){
+  showTtsTip("📱 检测到手机浏览器：已自动使用<b>在线朗读</b>（需联网）。若听不到声音，可点右上角「发音」按钮切换，或检查音量/网络。");
+  setTimeout(()=>{ const t=document.getElementById("ttsTip"); if(t) t.classList.remove("show"); },8000);
+}
+</script>
+</body>
+</html>
